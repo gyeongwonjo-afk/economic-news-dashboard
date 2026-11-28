@@ -1,6 +1,176 @@
 {
-  "updated_at": "2026-11-28T05:33:04.357Z",
+  "updated_at": "2026-11-28T14:45:36.884Z",
   "articles": [
+    {
+      "source_id": "hankyung",
+      "source_name": "한국경제",
+      "category": "거시경제·금리·환율",
+      "title": "개미 10명 중 7명 손실 봤는데…고개 드는 '코스피 바닥론'",
+      "url": "https://www.hankyung.com/article/2026112862667",
+      "summary": "",
+      "published": "Sat, 28 Nov 2026 21:51:04 +0900",
+      "scraped_at": "2026-11-28T14:45:28.791Z"
+    },
+    {
+      "source_id": "hankyung",
+      "source_name": "한국경제",
+      "category": "거시경제·금리·환율",
+      "title": "금요일 퇴근하고 바로 상하이 간다…강원도민에 '희소식'",
+      "url": "https://www.hankyung.com/article/202611274274g",
+      "summary": "",
+      "published": "Sat, 28 Nov 2026 17:00:03 +0900",
+      "scraped_at": "2026-11-28T14:45:28.791Z"
+    },
+    {
+      "source_id": "hankyung",
+      "source_name": "한국경제",
+      "category": "거시경제·금리·환율",
+      "title": "\"은퇴 후 어디서 살까\"…세계 실버타운에서 찾는 노후의 답",
+      "url": "https://www.hankyung.com/article/202611262546i",
+      "summary": "",
+      "published": "Sat, 28 Nov 2026 15:00:06 +0900",
+      "scraped_at": "2026-11-28T14:45:28.791Z"
+    },
+    {
+      "source_id": "mk",
+      "source_name": "매일경제",
+      "category": "산업·기업 이슈",
+      "title": "북한 노후 전투기 포착됐다…北 북창 공군기지에 무슨 일이",
+      "url": "https://www.mk.co.kr/news/politics/12220727",
+      "summary": "북한이 평안남도 북창 공군기지의 대규모 개보수 공사를 마치고 운영을 재개한 정황이 포착됐다. 27일(현지시간) 미국의 북한 전문매체 NK뉴스에 따르면 민간 위성업체 플래닛랩스의 위..",
+      "published": "Sat, 28 Nov 2026 17:03:26 +09:00",
+      "scraped_at": "2026-11-28T14:45:32.464Z"
+    },
+    {
+      "source_id": "mk",
+      "source_name": "매일경제",
+      "category": "산업·기업 이슈",
+      "title": "北, 인공기 가로세로 비율 2:1 → 1.65:1",
+      "url": "https://www.mk.co.kr/news/politics/12208253",
+      "summary": "북한이 지난 3월 헌법 개정을 통해 국기인 '인공기(홍람오각별기)'의 가로세로 비율을 기존 2대1에서 1.65대1로 바꾼 것으로 13일 파악됐다. 북한이 국기의 비율을 변경한 것은..",
+      "published": "Fri, 13 Nov 2026 17:31:11 +09:00",
+      "scraped_at": "2026-11-28T14:45:32.464Z"
+    },
+    {
+      "source_id": "yonhap",
+      "source_name": "연합뉴스",
+      "category": "국내 주식·증시",
+      "title": "판교신도시 개발 추진한 김윤기 전 건교부 장관 별세",
+      "url": "https://www.yna.co.kr/view/AKR20261128046500505",
+      "summary": "(서울=연합뉴스) 이충원 기자 = 김대중 정부에서 판교신도시 건설 추진을 본격화한 김윤기(金允起) 전 건설교통부 장관이 27일 오후 5시 22분...",
+      "published": "Sat, 28 Nov 2026 18:46:07 +0900",
+      "scraped_at": "2026-11-28T14:45:33.897Z"
+    },
+    {
+      "source_id": "yonhap",
+      "source_name": "연합뉴스",
+      "category": "국내 주식·증시",
+      "title": "상파울루 국제관계국장 \"기술, 고립 아닌 연결·성장 위한 도구\"",
+      "url": "https://www.yna.co.kr/view/AKR20261128043800371",
+      "summary": "(상파울루=연합뉴스) 성도현 기자 = \"기술은 사람을 대체하거나 사람을 주변 현실에서 고립시키는 도구가 아니라, 타인과 관계를 맺도록 연결하고 ...",
+      "published": "Sat, 28 Nov 2026 18:08:05 +0900",
+      "scraped_at": "2026-11-28T14:45:33.897Z"
+    },
+    {
+      "source_id": "yonhap",
+      "source_name": "연합뉴스",
+      "category": "국내 주식·증시",
+      "title": "韓총리, 삼전·하이닉스에 \"채용 많이 해달라\"…청년간담회도",
+      "url": "https://www.yna.co.kr/view/AKR20261128043500001",
+      "summary": "(서울=연합뉴스) 황윤기 기자 = 한성숙 국무총리는 28일 청년들의 취업 현실을 점검하고 삼성전자·SK하이닉스 등 대기업 관계자들에게 채용을 늘...",
+      "published": "Sat, 28 Nov 2026 17:37:33 +0900",
+      "scraped_at": "2026-11-28T14:45:33.897Z"
+    },
+    {
+      "source_id": "yonhap",
+      "source_name": "연합뉴스",
+      "category": "국내 주식·증시",
+      "title": "분당 재건축 선도지구 8곳 \"재초환 조속 폐지\" 공동성명",
+      "url": "https://www.yna.co.kr/view/AKR20261128042900003",
+      "summary": "(서울=연합뉴스) 임기창 기자 = 1기 신도시 재건축에 참여하는 경기 성남시 분당구 선도지구 대표들이 재건축 초과이익 환수제(재초환)의 조속한 ...",
+      "published": "Sat, 28 Nov 2026 17:34:23 +0900",
+      "scraped_at": "2026-11-28T14:45:33.897Z"
+    },
+    {
+      "source_id": "bloomberg",
+      "source_name": "Bloomberg",
+      "category": "글로벌 시장",
+      "title": "Travel Demand Holds Despite Higher Prices",
+      "url": "https://www.bloomberg.com/news/videos/2026-11-28/travel-demand-holds-despite-higher-prices-video",
+      "summary": "Travelers are heading into 2027 facing higher airfares and hotel rates, as strong demand boosts cruises and changing travel patterns put pressure on theme parks. On Bloomberg This Weekend, senior credit analyst of Bloomberg Intelligence Jody Lurie and aviation and travel correspondent at Flighty Kat",
+      "published": "Sat, 28 Nov 2026 14:08:59 GMT",
+      "scraped_at": "2026-11-28T14:45:34.277Z"
+    },
+    {
+      "source_id": "bloomberg",
+      "source_name": "Bloomberg",
+      "category": "글로벌 시장",
+      "title": "Higher Prices Test Holiday Shoppers",
+      "url": "https://www.bloomberg.com/news/videos/2026-11-28/higher-prices-test-holiday-shoppers-video",
+      "summary": "Holiday sales are expected to rise this season, but inflation means shoppers may be spending more without bringing home more goods, while value and convenience remain key drivers. On Bloomberg This Weekend, Bloomberg Intelligence Senior Retail Analyst Poonam Goyal tells hosts David Gura and Christin",
+      "published": "Sat, 28 Nov 2026 13:04:58 GMT",
+      "scraped_at": "2026-11-28T14:45:34.277Z"
+    },
+    {
+      "source_id": "bloomberg",
+      "source_name": "Bloomberg",
+      "category": "글로벌 시장",
+      "title": "India’s SEBI Weighs Exchange Platform for Pre-IPO Shares",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-28/india-s-sebi-weighs-exchange-platform-for-pre-ipo-shares",
+      "summary": "India’s markets regulator is weighing a specialized trading platform as part of efforts to rein in the grey market for shares of companies headed for initial public offerings.",
+      "published": "Sat, 28 Nov 2026 11:56:38 GMT",
+      "scraped_at": "2026-11-28T14:45:34.277Z"
+    },
+    {
+      "source_id": "bloomberg",
+      "source_name": "Bloomberg",
+      "category": "글로벌 시장",
+      "title": "Modi Nears Majority Needed to Increase India’s Parliament Seats",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-28/modi-nears-majority-needed-to-increase-india-s-parliament-seats",
+      "summary": "Prime Minister Narendra Modi’s government moved closer to clearing a contentious law to expand the size of India’s parliament after a regional opposition party declared support for the legislation.",
+      "published": "Sat, 28 Nov 2026 10:17:39 GMT",
+      "scraped_at": "2026-11-28T14:45:34.277Z"
+    },
+    {
+      "source_id": "bloomberg",
+      "source_name": "Bloomberg",
+      "category": "글로벌 시장",
+      "title": "Norway’s Wealth Fund Again Votes No to Musk’s Tesla Pay Package",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-28/norway-s-wealth-fund-again-votes-no-to-musk-s-tesla-pay-package",
+      "summary": "Norway’s $2.2 trillion sovereign wealth fund said it is voting against Elon Musk’s 2025 pay package at Tesla Inc.’s annual meeting next week.",
+      "published": "Sat, 28 Nov 2026 10:15:53 GMT",
+      "scraped_at": "2026-11-28T14:45:34.277Z"
+    },
+    {
+      "source_id": "bloomberg",
+      "source_name": "Bloomberg",
+      "category": "글로벌 시장",
+      "title": "Plunging Fuel Prices Bring Relief for Drivers and Central Banks",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-28/plunging-fuel-prices-bring-relief-for-drivers-and-central-banks",
+      "summary": "In a few short weeks, global fuel markets have lurched out of crisis, for now at least.",
+      "published": "Sat, 28 Nov 2026 10:00:00 GMT",
+      "scraped_at": "2026-11-28T14:45:34.277Z"
+    },
+    {
+      "source_id": "bloomberg",
+      "source_name": "Bloomberg",
+      "category": "글로벌 시장",
+      "title": "Eisenkot Edging Closer to Leading Israel With Talks Progressing",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-28/eisenkot-edging-closer-to-leading-israel-with-talks-progressing",
+      "summary": "With just over a week to go, Gadi Eisenkot is within striking distance of a coalition breakthrough that could secure him a parliamentary majority and loosen Benjamin Netanyahu’s three-decade grip on Israeli politics.",
+      "published": "Sat, 28 Nov 2026 09:00:00 GMT",
+      "scraped_at": "2026-11-28T14:45:34.277Z"
+    },
+    {
+      "source_id": "bloomberg",
+      "source_name": "Bloomberg",
+      "category": "글로벌 시장",
+      "title": "RBI Steps Up Gold Loan Scrutiny as Bullion Rout Signals Strain",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-28/rbi-steps-up-gold-loan-scrutiny-as-bullion-rout-signals-strain",
+      "summary": "India’s banking regulator is stepping up scrutiny of the nation’s $247 billion gold-loan sector as a sharp drop in bullion prices erodes the collateral that lenders demand from borrowers, according to people familiar with the matter.",
+      "published": "Sat, 28 Nov 2026 06:39:08 GMT",
+      "scraped_at": "2026-11-28T14:45:34.277Z"
+    },
     {
       "source_id": "hankyung",
       "source_name": "한국경제",
@@ -9950,266 +10120,6 @@
       "summary": "Bloomberg White House and National Security Editor Michelle Jamrisko tells Bloomberg This Weekend that President Donald Trump’s summit with Vladimir Putin and Xi Jinping reinforced his approach to diplomacy but left major questions unresolved over Ukraine and potential US security guarantees. Speaki",
       "published": "Sat, 21 Nov 2026 13:56:40 GMT",
       "scraped_at": "2026-11-21T20:18:12.813Z"
-    },
-    {
-      "source_id": "hankyung",
-      "source_name": "한국경제",
-      "category": "거시경제·금리·환율",
-      "title": "외국인 몰리더니 '초대박'…3500억 잭팟 터진 '한국 핫플' [류은혁의 유통기한]",
-      "url": "https://www.hankyung.com/article/202611200512i",
-      "summary": "",
-      "published": "Sat, 21 Nov 2026 20:00:02 +0900",
-      "scraped_at": "2026-11-21T13:54:21.225Z"
-    },
-    {
-      "source_id": "hankyung",
-      "source_name": "한국경제",
-      "category": "거시경제·금리·환율",
-      "title": "\"주말마다 먹어요\"…백종원 '홍콩반점' 제친 '뜻밖의 식당' [권용훈의 트렌드워치]",
-      "url": "https://www.hankyung.com/article/202611200868i",
-      "summary": "",
-      "published": "Sat, 21 Nov 2026 18:00:01 +0900",
-      "scraped_at": "2026-11-21T13:54:21.225Z"
-    },
-    {
-      "source_id": "hankyung",
-      "source_name": "한국경제",
-      "category": "거시경제·금리·환율",
-      "title": "또 '한일 경제 동맹' 강조한 최태원…\"韓日 AI 플랫폼 만들자\"",
-      "url": "https://www.hankyung.com/article/2026112114457",
-      "summary": "",
-      "published": "Sat, 21 Nov 2026 16:26:00 +0900",
-      "scraped_at": "2026-11-21T13:54:21.225Z"
-    },
-    {
-      "source_id": "hankyung",
-      "source_name": "한국경제",
-      "category": "거시경제·금리·환율",
-      "title": "\"SK하닉 통째로 산다\"…AI 노린 손정의 '1350조 계획' 폭로",
-      "url": "https://www.hankyung.com/article/2026112113827",
-      "summary": "",
-      "published": "Sat, 21 Nov 2026 14:58:05 +0900",
-      "scraped_at": "2026-11-21T13:54:21.225Z"
-    },
-    {
-      "source_id": "hankyung",
-      "source_name": "한국경제",
-      "category": "거시경제·금리·환율",
-      "title": "꽁치값 30% 뛰어도…'겨울 별미' 과메기 대박 이유 있었다 [프라이스&]",
-      "url": "https://www.hankyung.com/article/202611200765i",
-      "summary": "",
-      "published": "Sat, 21 Nov 2026 14:00:05 +0900",
-      "scraped_at": "2026-11-21T13:54:21.225Z"
-    },
-    {
-      "source_id": "hankyung",
-      "source_name": "한국경제",
-      "category": "거시경제·금리·환율",
-      "title": "\"20억 스타보다 5000만원 인플루언서\"…모델이 달라진다 [김소연의 얼굴전략]",
-      "url": "https://www.hankyung.com/article/202611200053g",
-      "summary": "",
-      "published": "Sat, 21 Nov 2026 13:00:01 +0900",
-      "scraped_at": "2026-11-21T13:54:21.225Z"
-    },
-    {
-      "source_id": "mk",
-      "source_name": "매일경제",
-      "category": "산업·기업 이슈",
-      "title": "김정은 빼고 북한 얘기?…트럼프·시진핑·푸틴 한자리 모이나",
-      "url": "https://www.mk.co.kr/news/world/12208799",
-      "summary": "19일 APEC 계기 회담 보도 핵군축·북한 문제 논의 가능성 美 대화 중재 요청 여부 주목 中·러와 셈법 달라 합의 난항미국과 중국, 러시아 정상이 한자리에 모여 북한 문제를 논..",
-      "published": "Sat, 14 Nov 2026 09:23:37 +09:00",
-      "scraped_at": "2026-11-21T13:54:24.524Z"
-    },
-    {
-      "source_id": "mk",
-      "source_name": "매일경제",
-      "category": "산업·기업 이슈",
-      "title": "美 중간선거 후에도 동맹 압박 지속…외교안보 원로들 “한미 신뢰 회복 시급”",
-      "url": "https://www.mk.co.kr/news/politics/12200413",
-      "summary": "송민순 “전작권 서두르면 美 협상 카드 될 수도” 조현동 “정보협력 제한 문제, 정상급서 해결해야” 美 의회 견제에 핵잠·우라늄 농축 협상 난항 우려 대미투자도 불확실성…”조사·청..",
-      "published": "Fri, 06 Nov 2026 14:30:57 +09:00",
-      "scraped_at": "2026-11-21T13:54:24.524Z"
-    },
-    {
-      "source_id": "mk",
-      "source_name": "매일경제",
-      "category": "산업·기업 이슈",
-      "title": "평양 찍고 서울 온다는데…전날 북한에 입국한 남자의 정체",
-      "url": "https://www.mk.co.kr/news/politics/12191162",
-      "summary": "이냐치오 카시스 스위스 외무장관 일행이 전날 평양에 도착했다고 조선중앙통신이 30일 보도했다. 중앙통신은 북한 외무성 일군과 스위스 주재 북한 대사, 북한 주재 스위스외교부 대표가..",
-      "published": "Fri, 30 Oct 2026 08:43:45 +09:00",
-      "scraped_at": "2026-11-21T13:54:24.524Z"
-    },
-    {
-      "source_id": "mk",
-      "source_name": "매일경제",
-      "category": "산업·기업 이슈",
-      "title": "박수치고 주먹 불끈…김정은과 동행한 리설주 주애, 어디 갔길래",
-      "url": "https://www.mk.co.kr/news/politics/12191152",
-      "summary": "김정은 국무위원장이 무인항공기술 전시회를 참관했다. 조선중앙통신은 30일 김정은 위원장과 군수공업부문, 국방성 지도간부 등이 참석한 가운데 ‘무인항공기술발전-2026’ 전시회가 전..",
-      "published": "Fri, 30 Oct 2026 08:20:52 +09:00",
-      "scraped_at": "2026-11-21T13:54:24.524Z"
-    },
-    {
-      "source_id": "yonhap",
-      "source_name": "연합뉴스",
-      "category": "국내 주식·증시",
-      "title": "K-베이커리 페스티벌 사흘간 37만명 찾아…\"내년엔 세계 축제로\"",
-      "url": "https://www.yna.co.kr/view/AKR20261121035200030",
-      "summary": "(서울=연합뉴스) 이상서 기자 = 대한제과협회는 18일부터 사흘간 종로구 광화문광장에서 열린 'K-베이커리 페스티벌 인(in) 광화문'에 37만...",
-      "published": "Sat, 21 Nov 2026 14:10:42 +0900",
-      "scraped_at": "2026-11-21T13:54:26.289Z"
-    },
-    {
-      "source_id": "bloomberg",
-      "source_name": "Bloomberg",
-      "category": "글로벌 시장",
-      "title": "Anthropic IPO Fails to Calm AI Jitters",
-      "url": "https://www.bloomberg.com/news/videos/2026-11-21/anthropic-ipo-fails-to-calm-ai-jitters-video",
-      "summary": "Seaport Research Partners Chief Equity Strategist Jonathan Golub tells Bloomberg This Weekend the sharp AI-driven market selloff looks overdone, arguing that demand for computing power remains strong and semiconductor earnings expectations continue to rise. Speaking with hosts David Gura and Christi",
-      "published": "Sat, 21 Nov 2026 13:43:18 GMT",
-      "scraped_at": "2026-11-21T13:54:26.525Z"
-    },
-    {
-      "source_id": "bloomberg",
-      "source_name": "Bloomberg",
-      "category": "글로벌 시장",
-      "title": "Just Ice Tea Builds on Honest Tea’s Legacy",
-      "url": "https://www.bloomberg.com/news/videos/2026-11-21/just-ice-tea-builds-on-honest-tea-s-legacy-video",
-      "summary": "Just Ice Tea co-founders Seth Goldman and Spike Mendelsohn tell Bloomberg This Weekend how they built the organic tea brand after Coca-Cola discontinued Honest Tea and are expanding with Awaken, a cold-brew tea with 120 milligrams of caffeine. Speaking with host Lisa Mateo, they discuss changing con",
-      "published": "Sat, 21 Nov 2026 13:19:50 GMT",
-      "scraped_at": "2026-11-21T13:54:26.525Z"
-    },
-    {
-      "source_id": "bloomberg",
-      "source_name": "Bloomberg",
-      "category": "글로벌 시장",
-      "title": "Putin Gains From Trump, Xi Summit Spotlight",
-      "url": "https://www.bloomberg.com/news/videos/2026-11-21/putin-gains-from-trump-xi-summit-spotlight-video",
-      "summary": "Bloomberg News White House Correspondent Jeff Mason tells Bloomberg This Weekend that Vladimir Putin emerged as a key beneficiary of his historic meeting with President Donald Trump and Xi Jinping, returning to the global stage alongside the US and Chinese leaders despite Russia’s continuing war in ",
-      "published": "Sat, 21 Nov 2026 13:12:23 GMT",
-      "scraped_at": "2026-11-21T13:54:26.525Z"
-    },
-    {
-      "source_id": "bloomberg",
-      "source_name": "Bloomberg",
-      "category": "글로벌 시장",
-      "title": "Trump’s Putin Ties Draw Focus After Summit",
-      "url": "https://www.bloomberg.com/news/videos/2026-11-21/trump-s-putin-ties-draw-focus-after-summit-video",
-      "summary": "Bloomberg Economics Analyst Alex Kokcharov tells Bloomberg This Weekend that President Donald Trump’s historic meeting with Vladimir Putin and Xi Jinping produced limited concrete results despite a joint declaration on energy, nuclear risks and other global issues. Speaking with hosts David Gura and",
-      "published": "Sat, 21 Nov 2026 13:05:13 GMT",
-      "scraped_at": "2026-11-21T13:54:26.525Z"
-    },
-    {
-      "source_id": "bloomberg",
-      "source_name": "Bloomberg",
-      "category": "글로벌 시장",
-      "title": "'Raise Taxes, Cut Spending': Bill Dudley on the Debt",
-      "url": "https://www.bloomberg.com/news/videos/2026-11-21/-raise-taxes-cut-spending-bill-dudley-on-the-debt-video",
-      "summary": "As US debt costs continue to soar, former New York Fed President Bill Dudley and Kathryn Judge of Columbia Law School discuss how to address America’s fiscal crisis, and whether Treasury Secretary Scott Bessent’s efforts to bring yields under control will pay off. (Source: Bloomberg)",
-      "published": "Sat, 21 Nov 2026 13:04:30 GMT",
-      "scraped_at": "2026-11-21T13:54:26.525Z"
-    },
-    {
-      "source_id": "bloomberg",
-      "source_name": "Bloomberg",
-      "category": "글로벌 시장",
-      "title": "Wall Street Asks What Can Save AI Trade After Anthropic Wipeout",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-21/wall-street-asks-what-can-save-ai-trade-after-anthropic-wipeout",
-      "summary": "It’s been a tough month for the stock market, rocked by back-to-back punches from the stunning ouster of Jensen Huang from Nvidia Corp. and the Democrats’ decisive victory in the midterm elections.",
-      "published": "Sat, 21 Nov 2026 13:00:00 GMT",
-      "scraped_at": "2026-11-21T13:54:26.525Z"
-    },
-    {
-      "source_id": "bloomberg",
-      "source_name": "Bloomberg",
-      "category": "글로벌 시장",
-      "title": "Anthropic Makes Its Public Market Debut",
-      "url": "https://www.bloomberg.com/news/videos/2026-11-21/anthropic-makes-its-public-market-debut-video",
-      "summary": "Bloomberg’s Ed Ludlow tells Bloomberg This Weekend that Anthropic’s landmark IPO tested investor appetite for frontier AI, giving the company fresh capital for its enormous computing needs as OpenAI considers its own path to the public markets. Speaking with hosts David Gura and Christina Ruffini, L",
-      "published": "Sat, 21 Nov 2026 12:59:40 GMT",
-      "scraped_at": "2026-11-21T13:54:26.525Z"
-    },
-    {
-      "source_id": "bloomberg",
-      "source_name": "Bloomberg",
-      "category": "글로벌 시장",
-      "title": "Russia Says Cargo Ship Attacked By Drones in Gulf of Finland",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-21/russia-says-cargo-ship-attacked-by-drones-in-gulf-of-finland",
-      "summary": "Russia said a cargo ship bound for its Kaliningrad exclave was targeted in neutral waters in the Gulf of Finland, highlighting growing risks to the country’s energy and food exports through critical Baltic shipping routes.",
-      "published": "Sat, 21 Nov 2026 11:44:46 GMT",
-      "scraped_at": "2026-11-21T13:54:26.525Z"
-    },
-    {
-      "source_id": "bloomberg",
-      "source_name": "Bloomberg",
-      "category": "글로벌 시장",
-      "title": "China Military Bars SF Express Over Procurement Misconduct",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-21/china-military-bans-sf-express-from-procurement-over-misconduct",
-      "summary": "SF Express Co., a Chinese delivery and logistics company, has been suspended from participating in military-wide procurement of goods, engineering and services over alleged violations.",
-      "published": "Sat, 21 Nov 2026 05:00:48 GMT",
-      "scraped_at": "2026-11-21T13:54:26.525Z"
-    },
-    {
-      "source_id": "bloomberg",
-      "source_name": "Bloomberg",
-      "category": "글로벌 시장",
-      "title": "How AI Is Forcing China to Reshape Industrial Policy",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-21/how-ai-is-forcing-china-to-reshape-industrial-policy",
-      "summary": "Kyle Chan on Beijing's plan to become technologically self-reliant.",
-      "published": "Sat, 21 Nov 2026 09:00:13 GMT",
-      "scraped_at": "2026-11-21T13:54:26.525Z"
-    },
-    {
-      "source_id": "bloomberg",
-      "source_name": "Bloomberg",
-      "category": "글로벌 시장",
-      "title": "Europe’s Power Market Is Flashing a Warning to Its Economy",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-21/europe-s-power-market-is-flashing-a-warning-to-its-economy",
-      "summary": "At a factory in Germany, there are increasingly hours when it is simply too expensive to produce steel.",
-      "published": "Sat, 21 Nov 2026 09:00:00 GMT",
-      "scraped_at": "2026-11-21T13:54:26.525Z"
-    },
-    {
-      "source_id": "bloomberg",
-      "source_name": "Bloomberg",
-      "category": "글로벌 시장",
-      "title": "Odd Lots: How AI Reshaped Chinese Industrial Policy (Podcast)",
-      "url": "https://www.bloomberg.com/news/audio/2026-11-21/odd-lots-how-ai-reshaped-chinese-industrial-policy-podcast",
-      "summary": "Can Chinese tech companies help the country achieve technological self-reliance while keeping up in the AI arms race? On this episode, we speak with Kyle Chan, a fellow at the Brookings Institution’s John L. Thornton China Center and author of the High Capacity newsletter, about Beijing’s response t",
-      "published": "Sat, 21 Nov 2026 09:00:00 GMT",
-      "scraped_at": "2026-11-21T13:54:26.525Z"
-    },
-    {
-      "source_id": "bloomberg",
-      "source_name": "Bloomberg",
-      "category": "글로벌 시장",
-      "title": "Italy’s Webuild Completes Takeover of Construction Group Trevi",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-21/italy-s-webuild-completes-takeover-of-construction-group-trevi",
-      "summary": "Webuild SpA, Italy’s biggest construction company, completed its tender offer for smaller competitor Trevi, adding to a string of acquisitions.",
-      "published": "Sat, 21 Nov 2026 08:42:34 GMT",
-      "scraped_at": "2026-11-21T13:54:26.525Z"
-    },
-    {
-      "source_id": "bloomberg",
-      "source_name": "Bloomberg",
-      "category": "글로벌 시장",
-      "title": "Billionaire Raises $720 Million Private Credit for Megha Buyout",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-20/billionaire-raises-720-million-private-credit-for-megha-buyout",
-      "summary": "Indian billionaire P.V. Krishna Reddy has secured about 67 billion rupees ($720 million) from global private credit investors to buy out his uncle’s stake in Megha Engineering & Infrastructures Ltd., according to people familiar with the matter, in a layered transaction that is one of the country’s ",
-      "published": "Fri, 20 Nov 2026 08:57:50 GMT",
-      "scraped_at": "2026-11-21T13:54:26.525Z"
-    },
-    {
-      "source_id": "bloomberg",
-      "source_name": "Bloomberg",
-      "category": "글로벌 시장",
-      "title": "China’s Top Planner Seeks Faster Construction of State Projects",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-21/china-s-top-planner-seeks-faster-construction-of-state-projects",
-      "summary": "China’s top planning agency urged local authorities to speed up the construction of government investment projects and disbursement of funds in a bid to spur growth in the world’s second-largest economy.",
-      "published": "Sat, 21 Nov 2026 05:24:06 GMT",
-      "scraped_at": "2026-11-21T13:54:26.525Z"
     }
   ]
 }
