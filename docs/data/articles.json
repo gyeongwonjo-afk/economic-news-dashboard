@@ -1,6 +1,796 @@
 {
-  "updated_at": "2026-11-30T05:11:47.653Z",
+  "updated_at": "2026-11-30T17:49:02.047Z",
   "articles": [
+    {
+      "source_id": "hankyung",
+      "source_name": "한국경제",
+      "category": "거시경제·금리·환율",
+      "title": "美분석가들,\"조정 끝,주식 사라\"믿어도될까?…美증시는 상승",
+      "url": "https://www.hankyung.com/article/202612010275i",
+      "summary": "",
+      "published": "Tue, 01 Dec 2026 00:29:29 +0900",
+      "scraped_at": "2026-11-30T17:48:54.914Z"
+    },
+    {
+      "source_id": "hankyung",
+      "source_name": "한국경제",
+      "category": "거시경제·금리·환율",
+      "title": "아마존,'MS오피스 제국'에 도전장…문서,수식,PT 앱 출시",
+      "url": "https://www.hankyung.com/article/202611300255i",
+      "summary": "",
+      "published": "Mon, 30 Nov 2026 23:33:02 +0900",
+      "scraped_at": "2026-11-30T17:48:54.914Z"
+    },
+    {
+      "source_id": "hankyung",
+      "source_name": "한국경제",
+      "category": "거시경제·금리·환율",
+      "title": "\"다들 TV 안 산다는데\"…유독 잘 팔리는 '이 제품' 정체",
+      "url": "https://www.hankyung.com/article/2026113002517",
+      "summary": "",
+      "published": "Mon, 30 Nov 2026 23:01:20 +0900",
+      "scraped_at": "2026-11-30T17:48:54.914Z"
+    },
+    {
+      "source_id": "hankyung",
+      "source_name": "한국경제",
+      "category": "거시경제·금리·환율",
+      "title": "폴크스바겐 안방서 반값공세…BYD,독일서 40% 세일",
+      "url": "https://www.hankyung.com/article/202611300245i",
+      "summary": "",
+      "published": "Mon, 30 Nov 2026 22:48:02 +0900",
+      "scraped_at": "2026-11-30T17:48:54.914Z"
+    },
+    {
+      "source_id": "hankyung",
+      "source_name": "한국경제",
+      "category": "거시경제·금리·환율",
+      "title": "테슬라·스페이스X 합병임박…테슬라 주주 20% 웃돈 챙길까?",
+      "url": "https://www.hankyung.com/article/202611300219i",
+      "summary": "",
+      "published": "Mon, 30 Nov 2026 21:45:28 +0900",
+      "scraped_at": "2026-11-30T17:48:54.914Z"
+    },
+    {
+      "source_id": "hankyung",
+      "source_name": "한국경제",
+      "category": "거시경제·금리·환율",
+      "title": "\"삼전닉스 지나치게 저평가\"…대만서 나온 韓증시 반등론",
+      "url": "https://www.hankyung.com/article/2026113002147",
+      "summary": "",
+      "published": "Mon, 30 Nov 2026 21:29:19 +0900",
+      "scraped_at": "2026-11-30T17:48:54.914Z"
+    },
+    {
+      "source_id": "hankyung",
+      "source_name": "한국경제",
+      "category": "거시경제·금리·환율",
+      "title": "\"한국 분이세요?\" 대기만 1시간…시골 식당도 대박 터졌다 [현장+]",
+      "url": "https://www.hankyung.com/article/202611308912g",
+      "summary": "",
+      "published": "Mon, 30 Nov 2026 20:00:04 +0900",
+      "scraped_at": "2026-11-30T17:48:54.914Z"
+    },
+    {
+      "source_id": "hankyung",
+      "source_name": "한국경제",
+      "category": "거시경제·금리·환율",
+      "title": "첨단칩도,'증류'도 막힌 中…내년에 美·中 AI격차 더 벌어진다",
+      "url": "https://www.hankyung.com/article/202611309833i",
+      "summary": "",
+      "published": "Mon, 30 Nov 2026 19:48:26 +0900",
+      "scraped_at": "2026-11-30T17:48:54.914Z"
+    },
+    {
+      "source_id": "hankyung",
+      "source_name": "한국경제",
+      "category": "거시경제·금리·환율",
+      "title": "롯데관광개발, 나인앤컴퍼니 인수 PEF에 400억 출자...VIP 가족 겨냥",
+      "url": "https://www.hankyung.com/article/202611300108i",
+      "summary": "",
+      "published": "Mon, 30 Nov 2026 19:32:38 +0900",
+      "scraped_at": "2026-11-30T17:48:54.914Z"
+    },
+    {
+      "source_id": "hankyung",
+      "source_name": "한국경제",
+      "category": "거시경제·금리·환율",
+      "title": "반도체 따라 韓 경제지표 '롤러코스터'",
+      "url": "https://www.hankyung.com/article/2026113098391",
+      "summary": "",
+      "published": "Mon, 30 Nov 2026 18:26:02 +0900",
+      "scraped_at": "2026-11-30T17:48:54.914Z"
+    },
+    {
+      "source_id": "hankyung",
+      "source_name": "한국경제",
+      "category": "거시경제·금리·환율",
+      "title": "AI 수출 3년새 4배 늘었지만…일자리 증가는 20%에 그쳐",
+      "url": "https://www.hankyung.com/article/2026113098401",
+      "summary": "",
+      "published": "Mon, 30 Nov 2026 18:24:55 +0900",
+      "scraped_at": "2026-11-30T17:48:54.914Z"
+    },
+    {
+      "source_id": "hankyung",
+      "source_name": "한국경제",
+      "category": "거시경제·금리·환율",
+      "title": "주식 양도·부동산 증여 활발…국세 101조 더 걷혀",
+      "url": "https://www.hankyung.com/article/2026113098431",
+      "summary": "",
+      "published": "Mon, 30 Nov 2026 18:24:38 +0900",
+      "scraped_at": "2026-11-30T17:48:54.914Z"
+    },
+    {
+      "source_id": "hankyung",
+      "source_name": "한국경제",
+      "category": "거시경제·금리·환율",
+      "title": "골목형상점가 우후죽순…지정기준 손본다",
+      "url": "https://www.hankyung.com/article/2026113098421",
+      "summary": "",
+      "published": "Mon, 30 Nov 2026 18:24:22 +0900",
+      "scraped_at": "2026-11-30T17:48:54.914Z"
+    },
+    {
+      "source_id": "hankyung",
+      "source_name": "한국경제",
+      "category": "거시경제·금리·환율",
+      "title": "美 데이터센터 규제에 韓 반사이익 보나",
+      "url": "https://www.hankyung.com/article/2026113098361",
+      "summary": "",
+      "published": "Mon, 30 Nov 2026 18:18:43 +0900",
+      "scraped_at": "2026-11-30T17:48:54.914Z"
+    },
+    {
+      "source_id": "hankyung",
+      "source_name": "한국경제",
+      "category": "거시경제·금리·환율",
+      "title": "중국산 전기차 무섭게 팔리더니…정부가 던진 '반격 카드'",
+      "url": "https://www.hankyung.com/article/2026113099331",
+      "summary": "",
+      "published": "Mon, 30 Nov 2026 18:16:08 +0900",
+      "scraped_at": "2026-11-30T17:48:54.914Z"
+    },
+    {
+      "source_id": "hankyung",
+      "source_name": "한국경제",
+      "category": "거시경제·금리·환율",
+      "title": "低PBR 기업 상속세 가중…기업가치 제고 노력땐 예외",
+      "url": "https://www.hankyung.com/article/2026113099291",
+      "summary": "",
+      "published": "Mon, 30 Nov 2026 18:11:13 +0900",
+      "scraped_at": "2026-11-30T17:48:54.914Z"
+    },
+    {
+      "source_id": "hankyung",
+      "source_name": "한국경제",
+      "category": "거시경제·금리·환율",
+      "title": "초고가·비거주 1주택자, 내년 종부세 대폭 늘어난다",
+      "url": "https://www.hankyung.com/article/2026113099311",
+      "summary": "",
+      "published": "Mon, 30 Nov 2026 18:10:10 +0900",
+      "scraped_at": "2026-11-30T17:48:54.914Z"
+    },
+    {
+      "source_id": "hankyung",
+      "source_name": "한국경제",
+      "category": "거시경제·금리·환율",
+      "title": "가업상속공제에 필수의료 병·의원, 박물관 포함",
+      "url": "https://www.hankyung.com/article/2026113099321",
+      "summary": "",
+      "published": "Mon, 30 Nov 2026 18:09:03 +0900",
+      "scraped_at": "2026-11-30T17:48:54.914Z"
+    },
+    {
+      "source_id": "hankyung",
+      "source_name": "한국경제",
+      "category": "거시경제·금리·환율",
+      "title": "'생맥주 주세 감면' 3년 연장",
+      "url": "https://www.hankyung.com/article/2026113099281",
+      "summary": "",
+      "published": "Mon, 30 Nov 2026 18:08:33 +0900",
+      "scraped_at": "2026-11-30T17:48:54.914Z"
+    },
+    {
+      "source_id": "hankyung",
+      "source_name": "한국경제",
+      "category": "거시경제·금리·환율",
+      "title": "[포토] 세제개편안 조세소위 통과",
+      "url": "https://www.hankyung.com/article/2026113099301",
+      "summary": "",
+      "published": "Mon, 30 Nov 2026 18:07:42 +0900",
+      "scraped_at": "2026-11-30T17:48:54.914Z"
+    },
+    {
+      "source_id": "hankyung",
+      "source_name": "한국경제",
+      "category": "거시경제·금리·환율",
+      "title": "토뱅, 3분기 누적 순익 992억…비이자부문이 최대실적 견인",
+      "url": "https://www.hankyung.com/article/2026113099371",
+      "summary": "",
+      "published": "Mon, 30 Nov 2026 18:06:26 +0900",
+      "scraped_at": "2026-11-30T17:48:54.914Z"
+    },
+    {
+      "source_id": "hankyung",
+      "source_name": "한국경제",
+      "category": "거시경제·금리·환율",
+      "title": "VIG·글랜우드 '차기 리더' 줄줄이 독립",
+      "url": "https://www.hankyung.com/article/2026113099351",
+      "summary": "",
+      "published": "Mon, 30 Nov 2026 18:05:53 +0900",
+      "scraped_at": "2026-11-30T17:48:54.914Z"
+    },
+    {
+      "source_id": "hankyung",
+      "source_name": "한국경제",
+      "category": "거시경제·금리·환율",
+      "title": "새도약기금 빚 탕감 15만명, 10년 이상 장기연체자 76%",
+      "url": "https://www.hankyung.com/article/2026113099401",
+      "summary": "",
+      "published": "Mon, 30 Nov 2026 18:04:52 +0900",
+      "scraped_at": "2026-11-30T17:48:54.914Z"
+    },
+    {
+      "source_id": "hankyung",
+      "source_name": "한국경제",
+      "category": "거시경제·금리·환율",
+      "title": "[포토] 광주에 'NH금융허브' 개소",
+      "url": "https://www.hankyung.com/article/2026113099361",
+      "summary": "",
+      "published": "Mon, 30 Nov 2026 18:04:37 +0900",
+      "scraped_at": "2026-11-30T17:48:54.914Z"
+    },
+    {
+      "source_id": "hankyung",
+      "source_name": "한국경제",
+      "category": "거시경제·금리·환율",
+      "title": "70년대생 은행장 시대…세대교체 신호탄",
+      "url": "https://www.hankyung.com/article/2026113099391",
+      "summary": "",
+      "published": "Mon, 30 Nov 2026 18:04:06 +0900",
+      "scraped_at": "2026-11-30T17:48:54.914Z"
+    },
+    {
+      "source_id": "hankyung",
+      "source_name": "한국경제",
+      "category": "거시경제·금리·환율",
+      "title": "내년부터 카드포인트로 지역상품권 산다",
+      "url": "https://www.hankyung.com/article/2026113099411",
+      "summary": "",
+      "published": "Mon, 30 Nov 2026 18:03:41 +0900",
+      "scraped_at": "2026-11-30T17:48:54.914Z"
+    },
+    {
+      "source_id": "hankyung",
+      "source_name": "한국경제",
+      "category": "거시경제·금리·환율",
+      "title": "차기 국민은행장 서기원 내정…5대銀 첫 70년대생 행장",
+      "url": "https://www.hankyung.com/article/2026113099441",
+      "summary": "",
+      "published": "Mon, 30 Nov 2026 18:03:22 +0900",
+      "scraped_at": "2026-11-30T17:48:54.914Z"
+    },
+    {
+      "source_id": "hankyung",
+      "source_name": "한국경제",
+      "category": "거시경제·금리·환율",
+      "title": "한식 셰프서 K전통주 선봉장으로…\"한국의 술 문화 알릴 것\"",
+      "url": "https://www.hankyung.com/article/2026113098661",
+      "summary": "",
+      "published": "Mon, 30 Nov 2026 18:03:00 +0900",
+      "scraped_at": "2026-11-30T17:48:54.914Z"
+    },
+    {
+      "source_id": "hankyung",
+      "source_name": "한국경제",
+      "category": "거시경제·금리·환율",
+      "title": "업종별 PBR 하위 50%, 상속세 더 낸다",
+      "url": "https://www.hankyung.com/article/2026113099461",
+      "summary": "",
+      "published": "Mon, 30 Nov 2026 17:48:35 +0900",
+      "scraped_at": "2026-11-30T17:48:54.914Z"
+    },
+    {
+      "source_id": "hankyung",
+      "source_name": "한국경제",
+      "category": "거시경제·금리·환율",
+      "title": "싸서 덥석 산 아이폰·스탠리, 짝퉁이었네",
+      "url": "https://www.hankyung.com/article/2026113099231",
+      "summary": "",
+      "published": "Mon, 30 Nov 2026 17:45:48 +0900",
+      "scraped_at": "2026-11-30T17:48:54.914Z"
+    },
+    {
+      "source_id": "mk",
+      "source_name": "매일경제",
+      "category": "산업·기업 이슈",
+      "title": "김정은 “패권·팽창 추구 안 해”…30여년 만에 외국 대사 직접 맞았다",
+      "url": "https://www.mk.co.kr/news/politics/12215777",
+      "summary": "러시아·베트남 등 10개국 대사 신임장 접수 “주권·안전 보장할 힘 필요”…대외 외교 행보 확대 주목김정은 북한 국무위원장이 국제정세와 동아시아의 안보 환경이 북한의 군사적 역량 ..",
+      "published": "Mon, 23 Nov 2026 07:21:39 +09:00",
+      "scraped_at": "2026-11-30T17:48:57.848Z"
+    },
+    {
+      "source_id": "mk",
+      "source_name": "매일경제",
+      "category": "산업·기업 이슈",
+      "title": "영변에 건물 하나 더 세운 북한…핵물질 연 35㎏ 추가 생산 가능성",
+      "url": "https://www.mk.co.kr/news/politics/12215766",
+      "summary": "기존 농축시설 연결된 L자형 건물 포착 원심분리기 추가 설치 땐  생산능력 최대 37㎏ 늘어날 가능성북한이 영변 핵시설 내 우라늄 농축시설을 추가로 증축한 가운데 새 건물에 원심분..",
+      "published": "Mon, 23 Nov 2026 06:41:33 +09:00",
+      "scraped_at": "2026-11-30T17:48:57.848Z"
+    },
+    {
+      "source_id": "yonhap",
+      "source_name": "연합뉴스",
+      "category": "국내 주식·증시",
+      "title": "부득이한 비거주 인정 3→4년 확대…병원도 가업상속공제 대상",
+      "url": "https://www.yna.co.kr/view/AKR20261130170600002",
+      "summary": "(세종=연합뉴스) 이세원 기자 = 국회 재정경제기획위원회는 30일 세제개편안을 의결하면서 여러 관심 법안을 정부안과 다르게 수정하거나 현행 제도...",
+      "published": "Mon, 30 Nov 2026 20:24:26 +0900",
+      "scraped_at": "2026-11-30T17:48:59.180Z"
+    },
+    {
+      "source_id": "yonhap",
+      "source_name": "연합뉴스",
+      "category": "국내 주식·증시",
+      "title": "재경위, 종부세 거주 차등·전기차 세액 공제 등 與 주도 의결(종합2보)",
+      "url": "https://www.yna.co.kr/view/AKR20261130090352001",
+      "summary": "(서울=연합뉴스) 박재하 최주성 기자 = 1세대 1주택자의 종합부동산세 기본공제액을 실거주 여부에 따라 차등 적용하는 정부의 부동산 세제개편안이...",
+      "published": "Mon, 30 Nov 2026 19:46:44 +0900",
+      "scraped_at": "2026-11-30T17:48:59.180Z"
+    },
+    {
+      "source_id": "yonhap",
+      "source_name": "연합뉴스",
+      "category": "국내 주식·증시",
+      "title": "11월 D램 가격 1.8% 상승…낸드는 23개월 만에 하락 전환",
+      "url": "https://www.yna.co.kr/view/AKR20261130168000003",
+      "summary": "(서울=연합뉴스) 임성호 기자 = 인공지능(AI) 수요 확대로 11월 D램 가격이 상승세를 이어가며 역대 최고치를 경신했지만, 가격 상승 폭은 ...",
+      "published": "Mon, 30 Nov 2026 19:26:16 +0900",
+      "scraped_at": "2026-11-30T17:48:59.180Z"
+    },
+    {
+      "source_id": "yonhap",
+      "source_name": "연합뉴스",
+      "category": "국내 주식·증시",
+      "title": "[인사] 지식재산처",
+      "url": "https://www.yna.co.kr/view/AKR20261130165000063",
+      "summary": "◇ 4급 승진",
+      "published": "Mon, 30 Nov 2026 19:08:17 +0900",
+      "scraped_at": "2026-11-30T17:48:59.180Z"
+    },
+    {
+      "source_id": "yonhap",
+      "source_name": "연합뉴스",
+      "category": "국내 주식·증시",
+      "title": "재경위, 종부세 거주 차등·전기차 세액 공제 등 與 주도 의결(종합)",
+      "url": "https://www.yna.co.kr/view/AKR20261130090351001",
+      "summary": "(서울=연합뉴스) 박재하 최주성 기자 = 1세대 1주택자의 종합부동산세 기본공제액을 실거주 여부에 따라 차등 적용하는 정부의 부동산 세제개편안이...",
+      "published": "Mon, 30 Nov 2026 18:43:54 +0900",
+      "scraped_at": "2026-11-30T17:48:59.180Z"
+    },
+    {
+      "source_id": "yonhap",
+      "source_name": "연합뉴스",
+      "category": "국내 주식·증시",
+      "title": "1주택 종부세, 공시가 14억까진 안 낸다…넘으면 거주 따라 차등(종합)",
+      "url": "https://www.yna.co.kr/view/AKR20261130153251002",
+      "summary": "(세종=연합뉴스) 이대희 기자 = 내년부터 1세대 1주택자의 종합부동산세 기본공제를 실거주 여부에 따라 달리 적용하는 정부 세제개편안이 국회 본...",
+      "published": "Mon, 30 Nov 2026 18:41:35 +0900",
+      "scraped_at": "2026-11-30T17:48:59.180Z"
+    },
+    {
+      "source_id": "yonhap",
+      "source_name": "연합뉴스",
+      "category": "국내 주식·증시",
+      "title": "1∼10월 국세, 작년보다 101조 더 걷혀…역대 최대(종합)",
+      "url": "https://www.yna.co.kr/view/AKR20261130062151002",
+      "summary": "(세종=연합뉴스) 안채원 기자 = 올해 1∼10월 누적 국세 수입이 1년 전보다 100조원 넘게 늘며 사상 처음 400조원을 돌파했다.",
+      "published": "Mon, 30 Nov 2026 18:32:13 +0900",
+      "scraped_at": "2026-11-30T17:48:59.180Z"
+    },
+    {
+      "source_id": "yonhap",
+      "source_name": "연합뉴스",
+      "category": "국내 주식·증시",
+      "title": "송미령 농식품장관, AI 방역 점검…\"산란계 농가 관리 강화\"",
+      "url": "https://www.yna.co.kr/view/AKR20261130126200030",
+      "summary": "(서울=연합뉴스) 한주홍 기자 = 송미령 농림축산식품부 장관은 30일 경기도청 북부청사 재난상황실과 포천축협을 찾아 고병원성 조류인플루엔자(AI...",
+      "published": "Mon, 30 Nov 2026 18:00:01 +0900",
+      "scraped_at": "2026-11-30T17:48:59.180Z"
+    },
+    {
+      "source_id": "yonhap",
+      "source_name": "연합뉴스",
+      "category": "국내 주식·증시",
+      "title": "[연합뉴스 이 시각 헤드라인] - 18:00",
+      "url": "https://www.yna.co.kr/view/AKR20261130153300011",
+      "summary": "■ 코스피, 증안펀드 기대감에 6.2% 급등…'5천피' 탈환",
+      "published": "Mon, 30 Nov 2026 18:00:01 +0900",
+      "scraped_at": "2026-11-30T17:48:59.180Z"
+    },
+    {
+      "source_id": "yonhap",
+      "source_name": "연합뉴스",
+      "category": "국내 주식·증시",
+      "title": "광주신세계 3조원대 광천터미널 개발 본궤도…사업 이행 협약",
+      "url": "https://www.yna.co.kr/view/AKR20261130154400054",
+      "summary": "(전남광주=연합뉴스) 장덕종 기자 = 광주신세계의 전남광주 광천터미널 복합화 사업이 도시계획 심의에 이어 공공기여·사업계획 이행 협약까지 마무리...",
+      "published": "Mon, 30 Nov 2026 17:45:23 +0900",
+      "scraped_at": "2026-11-30T17:48:59.180Z"
+    },
+    {
+      "source_id": "yonhap",
+      "source_name": "연합뉴스",
+      "category": "국내 주식·증시",
+      "title": "차기 KB국민은행장에 서기원 부행장…\"세대교체 방점\"(종합)",
+      "url": "https://www.yna.co.kr/view/AKR20261130153551002",
+      "summary": "(서울=연합뉴스) 한지훈 기자 = 차기 KB국민은행장에 서기원(54) 경영기획그룹 부행장이 내정됐다.",
+      "published": "Mon, 30 Nov 2026 17:44:06 +0900",
+      "scraped_at": "2026-11-30T17:48:59.180Z"
+    },
+    {
+      "source_id": "yonhap",
+      "source_name": "연합뉴스",
+      "category": "국내 주식·증시",
+      "title": "[속보] 재경위, 안덕수 국세청장 후보자 인사청문보고서 채택",
+      "url": "https://www.yna.co.kr/view/AKR20261130157700001",
+      "summary": "(",
+      "published": "Mon, 30 Nov 2026 17:39:06 +0900",
+      "scraped_at": "2026-11-30T17:48:59.180Z"
+    },
+    {
+      "source_id": "yonhap",
+      "source_name": "연합뉴스",
+      "category": "국내 주식·증시",
+      "title": "원주 기업 12곳, 강원 백년기업·유망중소기업 선정",
+      "url": "https://www.yna.co.kr/view/AKR20261130156100062",
+      "summary": "(원주=연합뉴스) 임보연 기자 = 강원 원주시는 30일 시청에서 유망중소기업 인증서 수여식을 열어 올해 강원도 유망중소기업에 선정된 지역 기업 ...",
+      "published": "Mon, 30 Nov 2026 17:32:13 +0900",
+      "scraped_at": "2026-11-30T17:48:59.180Z"
+    },
+    {
+      "source_id": "yonhap",
+      "source_name": "연합뉴스",
+      "category": "국내 주식·증시",
+      "title": "\"조상땅 찾아줍니다\"…임실군, 올해 후손 453명에게 96만㎡",
+      "url": "https://www.yna.co.kr/view/AKR20261130154000055",
+      "summary": "(임실=연합뉴스) 홍인철 기자 = 전북 임실군이 군민의 재산권 보호와 상속인의 권익 증진을 위해 '조상 땅 찾기'와 '안심상속 원스톱 서비스' ...",
+      "published": "Mon, 30 Nov 2026 17:31:23 +0900",
+      "scraped_at": "2026-11-30T17:48:59.180Z"
+    },
+    {
+      "source_id": "yonhap",
+      "source_name": "연합뉴스",
+      "category": "국내 주식·증시",
+      "title": "케이위더스, 외국인 인재 취업·정착 돕는 '코리아드림' 개최",
+      "url": "https://www.yna.co.kr/view/AKR20261130155100371",
+      "summary": "(서울=연합뉴스) 강성철 기자 = 인재파견 업체인 케이위더스는 국내 거주 외국인 유학생과 해외 인재들의 취업 및 정착을 돕는 네트워킹·채용 연계...",
+      "published": "Mon, 30 Nov 2026 17:30:58 +0900",
+      "scraped_at": "2026-11-30T17:48:59.180Z"
+    },
+    {
+      "source_id": "yonhap",
+      "source_name": "연합뉴스",
+      "category": "국내 주식·증시",
+      "title": "한일·일한의원연맹, 경협강화 특별결의문…최태원 요청에 화답",
+      "url": "https://www.yna.co.kr/view/AKR20261130063800003",
+      "summary": "(서울=연합뉴스) 조성흠 기자 = 한일의원연맹과 일한의원연맹이 양국 경제협력 강화에 대한 특별결의문을 채택했다.",
+      "published": "Mon, 30 Nov 2026 17:30:00 +0900",
+      "scraped_at": "2026-11-30T17:48:59.180Z"
+    },
+    {
+      "source_id": "yonhap",
+      "source_name": "연합뉴스",
+      "category": "국내 주식·증시",
+      "title": "롯데관광개발 \"씨씨지아이케이패션사모투자 합자회사株 400억 취득\"",
+      "url": "https://www.yna.co.kr/view/AKR20261130155000008",
+      "summary": "(서울=연합뉴스) 코스피 상장사 롯데관광개발[032350]은 자본시장과 금융투자업에 관한 법률에 의한 기관전용 사모집합투자기구 업체 씨씨지아이케...",
+      "published": "Mon, 30 Nov 2026 17:26:02 +0900",
+      "scraped_at": "2026-11-30T17:48:59.180Z"
+    },
+    {
+      "source_id": "yonhap",
+      "source_name": "연합뉴스",
+      "category": "국내 주식·증시",
+      "title": "1주택 종부세, 공시가 14억까진 안 낸다…넘으면 거주 따라 차등",
+      "url": "https://www.yna.co.kr/view/AKR20261130153200002",
+      "summary": "(세종=연합뉴스) 이대희 기자 = 내년부터 1세대 1주택자의 종합부동산세 기본공제를 실거주 여부에 따라 달리 적용하는 정부 세제개편안이 국회 상...",
+      "published": "Mon, 30 Nov 2026 17:22:46 +0900",
+      "scraped_at": "2026-11-30T17:48:59.180Z"
+    },
+    {
+      "source_id": "yonhap",
+      "source_name": "연합뉴스",
+      "category": "국내 주식·증시",
+      "title": "[2보] 차기 KB국민은행장에 서기원 부행장 내정",
+      "url": "https://www.yna.co.kr/view/AKR20261130153500002",
+      "summary": "(서울=연합뉴스) 한지훈 기자 = 차기 KB국민은행장에 서기원 경영기획그룹 부행장이 내정됐다.",
+      "published": "Mon, 30 Nov 2026 17:19:40 +0900",
+      "scraped_at": "2026-11-30T17:48:59.180Z"
+    },
+    {
+      "source_id": "yonhap",
+      "source_name": "연합뉴스",
+      "category": "국내 주식·증시",
+      "title": "음악창작자 73% \"AI 썼거나 쓸 것\"…음저협 \"양지서 관리하자\"(종합)",
+      "url": "https://www.yna.co.kr/view/AKR20261130119051005",
+      "summary": "(서울=연합뉴스) 이태수 기자 = 인공지능(AI)을 활용한 음악이 국내 주요 음원 차트 1위를 석권하고 지상파 TV 음악 프로그램 1위도 차지하...",
+      "published": "Mon, 30 Nov 2026 17:16:04 +0900",
+      "scraped_at": "2026-11-30T17:48:59.180Z"
+    },
+    {
+      "source_id": "yonhap",
+      "source_name": "연합뉴스",
+      "category": "국내 주식·증시",
+      "title": "[1보] KB국민은행장 최종 후보로 서기원 부행장 추천",
+      "url": "https://www.yna.co.kr/view/AKR20261130152700002",
+      "summary": "(",
+      "published": "Mon, 30 Nov 2026 17:15:25 +0900",
+      "scraped_at": "2026-11-30T17:48:59.180Z"
+    },
+    {
+      "source_id": "yonhap",
+      "source_name": "연합뉴스",
+      "category": "국내 주식·증시",
+      "title": "\"쇼핑 주도권 뺏길라\"…유통가, 외부 'AI 쇼핑 비서'에 빗장(종합)",
+      "url": "https://www.yna.co.kr/view/AKR20261130127051030",
+      "summary": "(서울=연합뉴스) 조민정 기자 = 주요 유통 플랫폼들이 외부 인공지능(AI)의 접근에 빗장을 높이고 있다.",
+      "published": "Mon, 30 Nov 2026 17:13:29 +0900",
+      "scraped_at": "2026-11-30T17:48:59.180Z"
+    },
+    {
+      "source_id": "yonhap",
+      "source_name": "연합뉴스",
+      "category": "국내 주식·증시",
+      "title": "외국인 오토바이 불법배달 1천명 넘게 적발…\"명의대여 수사 강화\"",
+      "url": "https://www.yna.co.kr/view/AKR20261130149400004",
+      "summary": "(서울=연합뉴스) 최원정 기자 = 외국인의 오토바이 배달업 불법 취업이 급증하는 가운데 정부가 명의·계정 대여에 대한 단속과 수사를 강화하기로 ...",
+      "published": "Mon, 30 Nov 2026 17:11:12 +0900",
+      "scraped_at": "2026-11-30T17:48:59.180Z"
+    },
+    {
+      "source_id": "yonhap",
+      "source_name": "연합뉴스",
+      "category": "국내 주식·증시",
+      "title": "서진시스템 \"종속회사 텍슨 주식 1천200억원에 추가취득\"",
+      "url": "https://www.yna.co.kr/view/AKR20261130149300008",
+      "summary": "(서울=연합뉴스) 코스닥 상장사 서진시스템[178320]은 반도체 장비 등 제조업 주요 종속회사 텍슨의 주식 392만4천775주를 약 1천200...",
+      "published": "Mon, 30 Nov 2026 17:06:54 +0900",
+      "scraped_at": "2026-11-30T17:48:59.180Z"
+    },
+    {
+      "source_id": "yonhap",
+      "source_name": "연합뉴스",
+      "category": "국내 주식·증시",
+      "title": "증안펀드 확대 시동…증액 규모·공적자금 투입 여부 주목",
+      "url": "https://www.yna.co.kr/view/AKR20261130146200002",
+      "summary": "(서울=연합뉴스) 배영경 김지연 강류나 기자 = 금융권이 30일 증권시장안정펀드(증안펀드) 출자금 납입에 착수하고 펀드 규모를 추가로 확대하기로...",
+      "published": "Mon, 30 Nov 2026 17:00:22 +0900",
+      "scraped_at": "2026-11-30T17:48:59.180Z"
+    },
+    {
+      "source_id": "yonhap",
+      "source_name": "연합뉴스",
+      "category": "국내 주식·증시",
+      "title": "농식품부, '제2의 라면' 육성…차세대 K푸드 수출 지원 3배 확대",
+      "url": "https://www.yna.co.kr/view/AKR20261130145500030",
+      "summary": "(서울=연합뉴스) 김세린 기자 = 농림축산식품부가 라면을 이을 차세대 수출 품목을 육성하기 위해 내년 유망 K푸드 수출 지원 사업 규모를 3배 ...",
+      "published": "Mon, 30 Nov 2026 17:00:01 +0900",
+      "scraped_at": "2026-11-30T17:48:59.180Z"
+    },
+    {
+      "source_id": "yonhap",
+      "source_name": "연합뉴스",
+      "category": "국내 주식·증시",
+      "title": "증시 급등에도 국고채 금리 하락…3년물 연 3.674%(종합)",
+      "url": "https://www.yna.co.kr/view/AKR20261130144751008",
+      "summary": "(서울=연합뉴스) 김태종 기자 = 30일 국내 증시가 큰 폭으로 상승했지만, 국고채는 금리가 하락하며 강세 마감했다.",
+      "published": "Mon, 30 Nov 2026 16:57:08 +0900",
+      "scraped_at": "2026-11-30T17:48:59.180Z"
+    },
+    {
+      "source_id": "yonhap",
+      "source_name": "연합뉴스",
+      "category": "국내 주식·증시",
+      "title": "진주시, 상평산단 재생사업 준공…노후 산단 체질 개선 기대",
+      "url": "https://www.yna.co.kr/view/AKR20261130143900052",
+      "summary": "(진주=연합뉴스) 박정헌 기자 = 경남 진주시는 상평동 상평일반산업단지 재생사업을 마치고 30일 준공식을 열었다.",
+      "published": "Mon, 30 Nov 2026 16:42:52 +0900",
+      "scraped_at": "2026-11-30T17:48:59.180Z"
+    },
+    {
+      "source_id": "yonhap",
+      "source_name": "연합뉴스",
+      "category": "국내 주식·증시",
+      "title": "국고채 금리 대체로 하락…3년물 연 3.674%",
+      "url": "https://www.yna.co.kr/view/AKR20261130144700008",
+      "summary": "(서울=연합뉴스) 30일 국고채 금리가 대체로 하락했다.",
+      "published": "Mon, 30 Nov 2026 16:41:30 +0900",
+      "scraped_at": "2026-11-30T17:48:59.180Z"
+    },
+    {
+      "source_id": "yonhap",
+      "source_name": "연합뉴스",
+      "category": "국내 주식·증시",
+      "title": "아이티엠반도체 \"종속회사에 335억원 출자\"",
+      "url": "https://www.yna.co.kr/view/AKR20261130143700008",
+      "summary": "(서울=연합뉴스) 코스닥 상장사 아이티엠반도체[084850]는 2차전지 보호회로 등의 제조 및 판매 종속회사(ITM SEMICONDUCTOR V...",
+      "published": "Mon, 30 Nov 2026 16:35:57 +0900",
+      "scraped_at": "2026-11-30T17:48:59.180Z"
+    },
+    {
+      "source_id": "bloomberg",
+      "source_name": "Bloomberg",
+      "category": "글로벌 시장",
+      "title": "Emerging Stocks Climb, Currencies Slip at End of Bruising Month",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-30/emerging-stocks-extend-gains-on-tech-rebound-rupee-outperforms",
+      "summary": "Emerging-market stocks advanced for a third day, trimming their monthly decline, as a rebound in the artificial-intelligence trade lifted Asian shares. Most currencies edged lower against the US dollar.",
+      "published": "Mon, 30 Nov 2026 11:22:37 GMT",
+      "scraped_at": "2026-11-30T17:48:59.571Z"
+    },
+    {
+      "source_id": "bloomberg",
+      "source_name": "Bloomberg",
+      "category": "글로벌 시장",
+      "title": "Stocks Rise as Bulls Buy Tech Companies, Holiday Shopping Surges",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-30/futures-climb-as-bulls-buy-tech-stocks-holiday-shopping-surges",
+      "summary": "US stocks advanced as technology shares extended Friday’s gains and strong spending over the Thanksgiving weekend boosted investor sentiment.",
+      "published": "Mon, 30 Nov 2026 13:10:50 GMT",
+      "scraped_at": "2026-11-30T17:48:59.571Z"
+    },
+    {
+      "source_id": "bloomberg",
+      "source_name": "Bloomberg",
+      "category": "글로벌 시장",
+      "title": "Connecticut Plans $1.2 Billion Debt Sale for Transit Upgrades",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-30/connecticut-plans-1-2-billion-debt-sale-for-transit-upgrades",
+      "summary": "The state of Connecticut is looking to sell $1.2 billion of bonds this week to help fund transportation infrastructure upgrades.",
+      "published": "Mon, 30 Nov 2026 17:01:22 GMT",
+      "scraped_at": "2026-11-30T17:48:59.571Z"
+    },
+    {
+      "source_id": "bloomberg",
+      "source_name": "Bloomberg",
+      "category": "글로벌 시장",
+      "title": "S&P 500 November Rout: Insider Buying Surges to Highest Since 2025",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-30/insider-buying-hits-highest-since-trade-war-as-us-stocks-swoon",
+      "summary": "At least one group on Wall Street has been frantically buying stocks during this month’s rout: corporate insiders.",
+      "published": "Mon, 30 Nov 2026 13:33:57 GMT",
+      "scraped_at": "2026-11-30T17:48:59.571Z"
+    },
+    {
+      "source_id": "bloomberg",
+      "source_name": "Bloomberg",
+      "category": "글로벌 시장",
+      "title": "Treasuries Fall as Traders Anticipate Jobs Data, Fed Meeting",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-30/treasuries-fall-as-traders-look-ahead-to-jobs-data-fed-meeting",
+      "summary": "Treasuries fell as gains for US stocks and oil kept pressure on the Federal Reserve to raise interest rates by at least a quarter-point next week.",
+      "published": "Mon, 30 Nov 2026 16:01:11 GMT",
+      "scraped_at": "2026-11-30T17:48:59.571Z"
+    },
+    {
+      "source_id": "bloomberg",
+      "source_name": "Bloomberg",
+      "category": "글로벌 시장",
+      "title": "Fed Chair Warsh Keeps Sending Mixed Messages, Piegza Says",
+      "url": "https://www.bloomberg.com/news/videos/2026-11-30/warsh-keeps-sending-mixed-messages-piegza-says-video",
+      "summary": "Stifel Chief Economist Lindsey Piegza says Federal Reserve Chair Kevin Warsh is sending conflicting messages to markets about monetary policy. She says there is somewhat of a difference between what they're saying and what they're doing. She speaks on \"Bloomberg Surveillance.\" (Source: Bloomberg)",
+      "published": "Mon, 30 Nov 2026 16:40:57 GMT",
+      "scraped_at": "2026-11-30T17:48:59.571Z"
+    },
+    {
+      "source_id": "bloomberg",
+      "source_name": "Bloomberg",
+      "category": "글로벌 시장",
+      "title": "Machado Proposes Venezuela Oil Law to Spur Investment Boom",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-30/venezuela-s-machado-plans-new-oil-law-to-unleash-investment-boom",
+      "summary": "Venezuelan opposition leader María Corina Machado is proposing to overhaul energy legislation if she becomes president to help increase foreign investment in the oil-rich country, according to a top adviser.",
+      "published": "Mon, 30 Nov 2026 15:40:19 GMT",
+      "scraped_at": "2026-11-30T17:48:59.571Z"
+    },
+    {
+      "source_id": "bloomberg",
+      "source_name": "Bloomberg",
+      "category": "글로벌 시장",
+      "title": "Stocks Rise as Lawmakers Prepare to Grill Nvidia Boss Jensen Huang",
+      "url": "https://www.bloomberg.com/news/videos/2026-11-30/bloomberg-surveillance-11-30-2026-video",
+      "summary": "Jonathan Ferro, Lisa Abramowicz and Annmarie Hordern speak daily with leaders and decision makers from Wall Street to Washington and beyond. No other program better positions investors and executives for the trading day than \"Bloomberg Surveillance.\" (Source: Bloomberg)",
+      "published": "Mon, 30 Nov 2026 16:31:17 GMT",
+      "scraped_at": "2026-11-30T17:48:59.571Z"
+    },
+    {
+      "source_id": "bloomberg",
+      "source_name": "Bloomberg",
+      "category": "글로벌 시장",
+      "title": "Nutrien Targets 9% Boost in Potash Fertilizer Output by 2029",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-30/nutrien-targets-9-boost-in-potash-fertilizer-output-by-2029",
+      "summary": "Fertilizer producer Nutrien Ltd. is looking to increase sales volumes by two million metric tons by 2029, marking the latest major North American player to boost output as geopolitical conflicts threaten global trade flows.",
+      "published": "Mon, 30 Nov 2026 16:30:29 GMT",
+      "scraped_at": "2026-11-30T17:48:59.571Z"
+    },
+    {
+      "source_id": "bloomberg",
+      "source_name": "Bloomberg",
+      "category": "글로벌 시장",
+      "title": "Ford vê potencial na Venezuela e mira híbridos flex no Brasil",
+      "url": "https://www.bloomberg.com/news/videos/2026-11-30/ford-ve-potencial-na-venezuela-e-olha-brasil-video",
+      "summary": "Leonardo Lara fala sobre os planos da Ford na Venezuela e no Brasil. Edição de Patricia Xavier.  (Source: Bloomberg)",
+      "published": "Mon, 30 Nov 2026 16:24:11 GMT",
+      "scraped_at": "2026-11-30T17:48:59.571Z"
+    },
+    {
+      "source_id": "bloomberg",
+      "source_name": "Bloomberg",
+      "category": "글로벌 시장",
+      "title": "Why Copper Is Heading for Its Worst Month Since 2011",
+      "url": "https://www.bloomberg.com/news/videos/2026-11-30/why-copper-is-heading-for-its-worst-month-since-2011-video",
+      "summary": "Copper is headed for its biggest monthly decline since September 2011 due to several forces coming under pressure at once, including enthusiasm over AI spending and expectations for US rates. Frank Monkam has more on \"Bloomberg Open Interest.\" (Source: Bloomberg)",
+      "published": "Mon, 30 Nov 2026 16:23:42 GMT",
+      "scraped_at": "2026-11-30T17:48:59.571Z"
+    },
+    {
+      "source_id": "bloomberg",
+      "source_name": "Bloomberg",
+      "category": "글로벌 시장",
+      "title": "Steady US Job Growth Keeps Fed’s Focus on Inflation",
+      "url": "https://www.bloomberg.com/news/videos/2026-11-30/steady-us-job-growth-keeps-fed-s-focus-on-inflation-video",
+      "summary": "The US job market in November likely extended a stretch of solid hiring in the wake of robust economic activity, allowing the Federal Reserve to focus squarely on efforts aimed at squeezing inflation.\nJeremy Schwartz, Senior US Economist at Nomura, gives his outlook for the US job market and the Fed",
+      "published": "Mon, 30 Nov 2026 16:21:19 GMT",
+      "scraped_at": "2026-11-30T17:48:59.571Z"
+    },
+    {
+      "source_id": "bloomberg",
+      "source_name": "Bloomberg",
+      "category": "글로벌 시장",
+      "title": "Black Friday’s Big Winners",
+      "url": "https://www.bloomberg.com/news/videos/2026-11-30/black-friday-s-big-winners",
+      "summary": "Black Friday sales were strong, and shoppers weren’t just buying more--prices were up, too. Goldman Sachs’ Kate McShane joins Bloomberg Open Interest to explain how longer promotions, rising costs, and a shift toward value are reshaping holiday retail, and why Walmart and Target may benefit. (Source",
+      "published": "Mon, 30 Nov 2026 16:14:24 GMT",
+      "scraped_at": "2026-11-30T17:48:59.571Z"
+    },
+    {
+      "source_id": "bloomberg",
+      "source_name": "Bloomberg",
+      "category": "글로벌 시장",
+      "title": "Ford vê potencial na Venezuela e mira híbridos flex no Brasil",
+      "url": "https://www.bloomberg.com/news/videos/2026-11-30/ford-ve-potencial-na-venezuela-e-mercado-menor-no-brasil-video",
+      "summary": "Leonardo Lara conta sobre os planos da Ford nos mercados da Venezuela e do Brasil. Edição de Patricia Xavier.  (Source: Bloomberg)",
+      "published": "Mon, 30 Nov 2026 16:07:02 GMT",
+      "scraped_at": "2026-11-30T17:48:59.571Z"
+    },
+    {
+      "source_id": "bloomberg",
+      "source_name": "Bloomberg",
+      "category": "글로벌 시장",
+      "title": "India ETF Eyes Best Monthly Inflow Since 2023 on AI Turmoil",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-30/india-etf-eyes-best-monthly-inflow-since-2023-on-ai-turmoil",
+      "summary": "Investors plowed cash into exchange-traded funds buying Indian stocks in November at the fastest clip in nearly three years as the artificial intelligence selloff drew traders into the Southeast Asian market.",
+      "published": "Mon, 30 Nov 2026 16:05:08 GMT",
+      "scraped_at": "2026-11-30T17:48:59.571Z"
+    },
+    {
+      "source_id": "bloomberg",
+      "source_name": "Bloomberg",
+      "category": "글로벌 시장",
+      "title": "Why Car Dealers Are so Rich and Powerful",
+      "url": "https://www.bloomberg.com/news/newsletters/2026-11-30/why-car-dealers-are-so-rich-and-powerful",
+      "summary": "They are a microcosm of American capitalism.",
+      "published": "Mon, 30 Nov 2026 16:00:01 GMT",
+      "scraped_at": "2026-11-30T17:48:59.571Z"
+    },
+    {
+      "source_id": "bloomberg",
+      "source_name": "Bloomberg",
+      "category": "글로벌 시장",
+      "title": "Tesla, SpaceX Merger Talks; Novartis Down on Skin Treatment Results | Stock Movers",
+      "url": "https://www.bloomberg.com/news/videos/2026-11-30/tesla-spacex-merger-talks-novartis-skin-treatment-video",
+      "summary": "On this episode of Stock Movers:\n\n- Shares of Elon Musk’s Tesla (TSLA) rise as SpaceX (SPCX) stock slips following a weekend report from the Wall Street Journal that the companies are closing in on a merger.\n- ASML Holding (ASML NA) revenue in 2028 could be around 10% lower than projected if propose",
+      "published": "Mon, 30 Nov 2026 15:53:27 GMT",
+      "scraped_at": "2026-11-30T17:48:59.571Z"
+    },
     {
       "source_id": "hankyung",
       "source_name": "한국경제",
@@ -9700,796 +10490,6 @@
       "summary": "Kymera Therapeutics Inc. is seeking to raise $1.5 billion in a share sale, according to a statement.",
       "published": "Mon, 23 Nov 2026 22:00:24 GMT",
       "scraped_at": "2026-11-24T03:37:08.235Z"
-    },
-    {
-      "source_id": "hankyung",
-      "source_name": "한국경제",
-      "category": "거시경제·금리·환율",
-      "title": "젠슨 황 돌아왔지만 끝난게 아니다…그를 기다리는 3개의 폭탄",
-      "url": "https://www.hankyung.com/article/202611245392i",
-      "summary": "",
-      "published": "Tue, 24 Nov 2026 00:50:11 +0900",
-      "scraped_at": "2026-11-23T16:51:36.831Z"
-    },
-    {
-      "source_id": "hankyung",
-      "source_name": "한국경제",
-      "category": "거시경제·금리·환율",
-      "title": "젠슨황, 이사회 만장일치로 엔비디아 복귀…주가는 폭등 [박신영의 개장전 요것만]",
-      "url": "https://www.hankyung.com/article/202611245384i",
-      "summary": "",
-      "published": "Tue, 24 Nov 2026 00:40:05 +0900",
-      "scraped_at": "2026-11-23T16:51:36.831Z"
-    },
-    {
-      "source_id": "hankyung",
-      "source_name": "한국경제",
-      "category": "거시경제·금리·환율",
-      "title": "젠슨 황, 사임 11일 만에 복귀…엔비디아 \"역량 충분\"",
-      "url": "https://www.hankyung.com/article/202611245387i",
-      "summary": "",
-      "published": "Tue, 24 Nov 2026 00:35:04 +0900",
-      "scraped_at": "2026-11-23T16:51:36.831Z"
-    },
-    {
-      "source_id": "hankyung",
-      "source_name": "한국경제",
-      "category": "거시경제·금리·환율",
-      "title": "젠슨황 복귀에 美증시 기사회생…엔비디아 30%·나스닥 6.7%↑",
-      "url": "https://www.hankyung.com/article/202611235365i",
-      "summary": "",
-      "published": "Tue, 24 Nov 2026 00:08:18 +0900",
-      "scraped_at": "2026-11-23T16:51:36.831Z"
-    },
-    {
-      "source_id": "hankyung",
-      "source_name": "한국경제",
-      "category": "거시경제·금리·환율",
-      "title": "[속보] 젠슨 황 \"엔비디아 복귀 영광…가족의 사랑에 감사\"",
-      "url": "https://www.hankyung.com/article/2026112353457",
-      "summary": "",
-      "published": "Mon, 23 Nov 2026 23:25:46 +0900",
-      "scraped_at": "2026-11-23T16:51:36.831Z"
-    },
-    {
-      "source_id": "hankyung",
-      "source_name": "한국경제",
-      "category": "거시경제·금리·환율",
-      "title": "젠슨 황 CEO 즉시 복귀…엔비디아 주가 30% 폭등",
-      "url": "https://www.hankyung.com/article/202611235336i",
-      "summary": "",
-      "published": "Mon, 23 Nov 2026 23:22:43 +0900",
-      "scraped_at": "2026-11-23T16:51:36.831Z"
-    },
-    {
-      "source_id": "hankyung",
-      "source_name": "한국경제",
-      "category": "거시경제·금리·환율",
-      "title": "Arm 르네 하스, 2033년까지 계약연장…손정의가 붙잡았다",
-      "url": "https://www.hankyung.com/article/202611235310i",
-      "summary": "",
-      "published": "Mon, 23 Nov 2026 22:28:58 +0900",
-      "scraped_at": "2026-11-23T16:51:36.831Z"
-    },
-    {
-      "source_id": "hankyung",
-      "source_name": "한국경제",
-      "category": "거시경제·금리·환율",
-      "title": "\"기다려온 기회\"…美증시 폭락에 모건스탠리가 외쳤다",
-      "url": "https://www.hankyung.com/article/202611235289i",
-      "summary": "",
-      "published": "Mon, 23 Nov 2026 21:48:44 +0900",
-      "scraped_at": "2026-11-23T16:51:36.831Z"
-    },
-    {
-      "source_id": "hankyung",
-      "source_name": "한국경제",
-      "category": "거시경제·금리·환율",
-      "title": "\"5000원짜리가 2만원?\"…다이소 갈 때마다 '품절' 뭐길래",
-      "url": "https://www.hankyung.com/article/202611234601g",
-      "summary": "",
-      "published": "Mon, 23 Nov 2026 21:00:02 +0900",
-      "scraped_at": "2026-11-23T16:51:36.831Z"
-    },
-    {
-      "source_id": "hankyung",
-      "source_name": "한국경제",
-      "category": "거시경제·금리·환율",
-      "title": "사이버보안 공룡 탄생…크라우드스트라이크, 지스케일러 인수",
-      "url": "https://www.hankyung.com/article/202611235261i",
-      "summary": "",
-      "published": "Mon, 23 Nov 2026 20:59:43 +0900",
-      "scraped_at": "2026-11-23T16:51:36.831Z"
-    },
-    {
-      "source_id": "hankyung",
-      "source_name": "한국경제",
-      "category": "거시경제·금리·환율",
-      "title": "사흘 만에 1300명 '대박'…성수동에 뜬 中 가전의 정체 [현장+]",
-      "url": "https://www.hankyung.com/article/202611234615g",
-      "summary": "",
-      "published": "Mon, 23 Nov 2026 20:01:33 +0900",
-      "scraped_at": "2026-11-23T16:51:36.831Z"
-    },
-    {
-      "source_id": "hankyung",
-      "source_name": "한국경제",
-      "category": "거시경제·금리·환율",
-      "title": "中, 무역흑자 적어보이기 전략…금값 하락에 281조원 사재기",
-      "url": "https://www.hankyung.com/article/202611235200i",
-      "summary": "",
-      "published": "Mon, 23 Nov 2026 19:22:51 +0900",
-      "scraped_at": "2026-11-23T16:51:36.831Z"
-    },
-    {
-      "source_id": "hankyung",
-      "source_name": "한국경제",
-      "category": "거시경제·금리·환율",
-      "title": "이민자가 일자리에 미치는 영향…경제학의 결론은?",
-      "url": "https://www.hankyung.com/article/2026112348951",
-      "summary": "",
-      "published": "Mon, 23 Nov 2026 18:40:17 +0900",
-      "scraped_at": "2026-11-23T16:51:36.831Z"
-    },
-    {
-      "source_id": "hankyung",
-      "source_name": "한국경제",
-      "category": "거시경제·금리·환율",
-      "title": "유주원 \"학벌도 인맥도 없지만 기술력 하나로 美 시장 뚫었죠\"",
-      "url": "https://www.hankyung.com/article/2026112351121",
-      "summary": "",
-      "published": "Mon, 23 Nov 2026 18:20:53 +0900",
-      "scraped_at": "2026-11-23T16:51:36.831Z"
-    },
-    {
-      "source_id": "hankyung",
-      "source_name": "한국경제",
-      "category": "거시경제·금리·환율",
-      "title": "두산, 다문화 가정 등에 장학금 5억 원 지원",
-      "url": "https://www.hankyung.com/article/2026112351101",
-      "summary": "",
-      "published": "Mon, 23 Nov 2026 18:17:34 +0900",
-      "scraped_at": "2026-11-23T16:51:36.831Z"
-    },
-    {
-      "source_id": "hankyung",
-      "source_name": "한국경제",
-      "category": "거시경제·금리·환율",
-      "title": "농협銀, 농어촌 학교에 학습공간 개선",
-      "url": "https://www.hankyung.com/article/2026112351051",
-      "summary": "",
-      "published": "Mon, 23 Nov 2026 18:16:36 +0900",
-      "scraped_at": "2026-11-23T16:51:36.831Z"
-    },
-    {
-      "source_id": "hankyung",
-      "source_name": "한국경제",
-      "category": "거시경제·금리·환율",
-      "title": "신한銀, 소아암 환아 응원 달리기 개최",
-      "url": "https://www.hankyung.com/article/2026112351041",
-      "summary": "",
-      "published": "Mon, 23 Nov 2026 18:15:59 +0900",
-      "scraped_at": "2026-11-23T16:51:36.831Z"
-    },
-    {
-      "source_id": "hankyung",
-      "source_name": "한국경제",
-      "category": "거시경제·금리·환율",
-      "title": "신협중앙회, 국가유산청과 전국 사찰 등에 난연복 후원",
-      "url": "https://www.hankyung.com/article/2026112350991",
-      "summary": "",
-      "published": "Mon, 23 Nov 2026 18:11:14 +0900",
-      "scraped_at": "2026-11-23T16:51:36.831Z"
-    },
-    {
-      "source_id": "hankyung",
-      "source_name": "한국경제",
-      "category": "거시경제·금리·환율",
-      "title": "반도체 고점론 공방 확산…삼전닉스 \"빅테크 장기계약 변동없다\"",
-      "url": "https://www.hankyung.com/article/2026112350891",
-      "summary": "",
-      "published": "Mon, 23 Nov 2026 18:04:21 +0900",
-      "scraped_at": "2026-11-23T16:51:36.831Z"
-    },
-    {
-      "source_id": "hankyung",
-      "source_name": "한국경제",
-      "category": "거시경제·금리·환율",
-      "title": "포스코퓨처엠 \"차세대 음극재, 매달 수백건 테스트\"",
-      "url": "https://www.hankyung.com/article/2026112350921",
-      "summary": "",
-      "published": "Mon, 23 Nov 2026 18:01:52 +0900",
-      "scraped_at": "2026-11-23T16:51:36.831Z"
-    },
-    {
-      "source_id": "hankyung",
-      "source_name": "한국경제",
-      "category": "거시경제·금리·환율",
-      "title": "롯데타워 2년만에 담보 해제…'그룹의 심장' 되찾은 신동빈",
-      "url": "https://www.hankyung.com/article/2026112350901",
-      "summary": "",
-      "published": "Mon, 23 Nov 2026 18:01:07 +0900",
-      "scraped_at": "2026-11-23T16:51:36.831Z"
-    },
-    {
-      "source_id": "hankyung",
-      "source_name": "한국경제",
-      "category": "거시경제·금리·환율",
-      "title": "삼성물산 건설부문장에 최영재 사장",
-      "url": "https://www.hankyung.com/article/2026112350911",
-      "summary": "",
-      "published": "Mon, 23 Nov 2026 17:57:11 +0900",
-      "scraped_at": "2026-11-23T16:51:36.831Z"
-    },
-    {
-      "source_id": "hankyung",
-      "source_name": "한국경제",
-      "category": "거시경제·금리·환율",
-      "title": "LS전선, 뉴욕 전력망에 7천억 케이블 공급",
-      "url": "https://www.hankyung.com/article/2026112350931",
-      "summary": "",
-      "published": "Mon, 23 Nov 2026 17:56:13 +0900",
-      "scraped_at": "2026-11-23T16:51:36.831Z"
-    },
-    {
-      "source_id": "hankyung",
-      "source_name": "한국경제",
-      "category": "거시경제·금리·환율",
-      "title": "HMM, 美 넥스트파워와 '그린세일링 서비스' 계약",
-      "url": "https://www.hankyung.com/article/2026112350941",
-      "summary": "",
-      "published": "Mon, 23 Nov 2026 17:55:58 +0900",
-      "scraped_at": "2026-11-23T16:51:36.831Z"
-    },
-    {
-      "source_id": "hankyung",
-      "source_name": "한국경제",
-      "category": "거시경제·금리·환율",
-      "title": "이재근 \"KB, 국내 1등서 글로벌 리딩 플랫폼으로\"",
-      "url": "https://www.hankyung.com/article/2026112350061",
-      "summary": "",
-      "published": "Mon, 23 Nov 2026 17:48:38 +0900",
-      "scraped_at": "2026-11-23T16:51:36.831Z"
-    },
-    {
-      "source_id": "hankyung",
-      "source_name": "한국경제",
-      "category": "거시경제·금리·환율",
-      "title": "카카오AI·카카오X 분할상장 계획도 '안갯속'",
-      "url": "https://www.hankyung.com/article/2026112349881",
-      "summary": "",
-      "published": "Mon, 23 Nov 2026 17:48:16 +0900",
-      "scraped_at": "2026-11-23T16:51:36.831Z"
-    },
-    {
-      "source_id": "hankyung",
-      "source_name": "한국경제",
-      "category": "거시경제·금리·환율",
-      "title": "중복상장 규제 후폭풍…1.5兆 국제소송 당한 카카오",
-      "url": "https://www.hankyung.com/article/2026112350741",
-      "summary": "",
-      "published": "Mon, 23 Nov 2026 17:48:03 +0900",
-      "scraped_at": "2026-11-23T16:51:36.831Z"
-    },
-    {
-      "source_id": "hankyung",
-      "source_name": "한국경제",
-      "category": "거시경제·금리·환율",
-      "title": "박종복 前 SC제일은행장, 차기 은행연합회장에 내정",
-      "url": "https://www.hankyung.com/article/2026112350071",
-      "summary": "",
-      "published": "Mon, 23 Nov 2026 17:46:42 +0900",
-      "scraped_at": "2026-11-23T16:51:36.831Z"
-    },
-    {
-      "source_id": "hankyung",
-      "source_name": "한국경제",
-      "category": "거시경제·금리·환율",
-      "title": "\"호텔까지 갈 차 잡아줘\"…예약부터 결제까지 AI가 척척",
-      "url": "https://www.hankyung.com/article/2026112350051",
-      "summary": "",
-      "published": "Mon, 23 Nov 2026 17:45:51 +0900",
-      "scraped_at": "2026-11-23T16:51:36.831Z"
-    },
-    {
-      "source_id": "hankyung",
-      "source_name": "한국경제",
-      "category": "거시경제·금리·환율",
-      "title": "신한銀, 게임형 금융서비스 '키워요' 출시",
-      "url": "https://www.hankyung.com/article/2026112350101",
-      "summary": "",
-      "published": "Mon, 23 Nov 2026 17:44:51 +0900",
-      "scraped_at": "2026-11-23T16:51:36.831Z"
-    },
-    {
-      "source_id": "mk",
-      "source_name": "매일경제",
-      "category": "산업·기업 이슈",
-      "title": "트럼프 뿌리쳤던 김정은 … 외국대사 만나 '정상국가' 부각",
-      "url": "https://www.mk.co.kr/news/politics/12216398",
-      "summary": "김정은 북한 국무위원장이 각국의 신임 주북 대사들로부터 신임장을 받고 자신의 외교·안보·경제 정책 기조를 직접 설명하는 이례적인 외교 행보를 보였다. 도널드 트럼프 미국 대통령의 ..",
-      "published": "Mon, 23 Nov 2026 17:47:17 +09:00",
-      "scraped_at": "2026-11-23T16:51:40.018Z"
-    },
-    {
-      "source_id": "mk",
-      "source_name": "매일경제",
-      "category": "산업·기업 이슈",
-      "title": "北, ‘악마의 무기’ 집속탄 무력시위…축구장 18개 면적 공격력 과시",
-      "url": "https://www.mk.co.kr/news/politics/12192607",
-      "summary": "MDL 확인 군사회담은 외면하며 韓GP 모의표적 정밀타격력 과시 韓 광역 표적 초토화 역량도 부각 軍 “北, 정주 일대서 서해로 발사”북한이 공중에서 수백 개의 자탄(子彈)을 흩뿌..",
-      "published": "Sun, 01 Nov 2026 11:49:43 +09:00",
-      "scraped_at": "2026-11-23T16:51:40.018Z"
-    },
-    {
-      "source_id": "mk",
-      "source_name": "매일경제",
-      "category": "산업·기업 이슈",
-      "title": "“저능아” “겁먹은 개” 말폭탄 던진 김여정…10월 예고됐던 확성기는 ‘조용’",
-      "url": "https://www.mk.co.kr/news/politics/12192593",
-      "summary": "김여정 북한 노동당 총무부장이 대남 확성기 가동을 예고했던 시한인 10월이 지났지만, 현재까지 실제 방송 재개 동향은 포착되지 않은 것으로 전해졌다. 군 관계자는 1일 연합뉴스에 ..",
-      "published": "Sun, 01 Nov 2026 10:52:05 +09:00",
-      "scraped_at": "2026-11-23T16:51:40.018Z"
-    },
-    {
-      "source_id": "yonhap",
-      "source_name": "연합뉴스",
-      "category": "국내 주식·증시",
-      "title": "미래에셋증권, 'IB 총괄' 사업부 폐지…도입 1년만",
-      "url": "https://www.yna.co.kr/view/AKR20261123163400008",
-      "summary": "(서울=연합뉴스) 곽윤아 기자 = 미래에셋증권[006800]이 IB 사업을 총괄하는 IB사업부를 도입 1년 만에 폐지했다.",
-      "published": "Mon, 23 Nov 2026 19:00:26 +0900",
-      "scraped_at": "2026-11-23T16:51:41.521Z"
-    },
-    {
-      "source_id": "yonhap",
-      "source_name": "연합뉴스",
-      "category": "국내 주식·증시",
-      "title": "LH, 공공주택 4천232가구 공모 연기…연내 선정 차질 우려",
-      "url": "https://www.yna.co.kr/view/AKR20261123157200003",
-      "summary": "(세종=연합뉴스) 오진송 기자 = 한국토지주택공사(LH)가 남양주왕숙2와 고양창릉 등 수도권 공공주택 4천232가구의 민간사업자 공모를 시작한 ...",
-      "published": "Mon, 23 Nov 2026 18:59:20 +0900",
-      "scraped_at": "2026-11-23T16:51:41.521Z"
-    },
-    {
-      "source_id": "yonhap",
-      "source_name": "연합뉴스",
-      "category": "국내 주식·증시",
-      "title": "인스피언 \"라온시큐리티 주식 30억원어치 취득…지분율 100%\"",
-      "url": "https://www.yna.co.kr/view/AKR20261123162100008",
-      "summary": "(서울=연합뉴스) 코스닥 상장사 인스피언[465480]은 보안컨설팅, 소프트웨어개발 및 공급업 업체 라온시큐리티의 주식 1만7천580주를 30억...",
-      "published": "Mon, 23 Nov 2026 18:40:31 +0900",
-      "scraped_at": "2026-11-23T16:51:41.521Z"
-    },
-    {
-      "source_id": "yonhap",
-      "source_name": "연합뉴스",
-      "category": "국내 주식·증시",
-      "title": "[연합뉴스 이 시각 헤드라인] - 18:00",
-      "url": "https://www.yna.co.kr/view/AKR20261123150300011",
-      "summary": "■ 李대통령, 외교·통일 포함 중폭개각…국정원장 강금실 파격발탁",
-      "published": "Mon, 23 Nov 2026 18:00:00 +0900",
-      "scraped_at": "2026-11-23T16:51:41.521Z"
-    },
-    {
-      "source_id": "yonhap",
-      "source_name": "연합뉴스",
-      "category": "국내 주식·증시",
-      "title": "금융위, '매출 허위 계상' 피델릭스·관계자에 과징금 3.7억",
-      "url": "https://www.yna.co.kr/view/AKR20261123156800002",
-      "summary": "(서울=연합뉴스) 강수련 기자 = 금융위원회는 제20차 회의에서 회계처리 기준을 위반해 재무제표를 작성·공시한 피델릭스[032580]와 회사 관...",
-      "published": "Mon, 23 Nov 2026 17:40:57 +0900",
-      "scraped_at": "2026-11-23T16:51:41.521Z"
-    },
-    {
-      "source_id": "yonhap",
-      "source_name": "연합뉴스",
-      "category": "국내 주식·증시",
-      "title": "전북지사·의원들, 현대차 로봇연구소 찾아 새만금 연계 모색",
-      "url": "https://www.yna.co.kr/view/AKR20261123124200055",
-      "summary": "(전주=연합뉴스) 김동철 기자 = 이원택 전북특별자치도지사와 지역 국회의원들이 23일 경기 의왕시 현대자동차그룹 의왕연구소 로보틱스랩을 찾아 첨...",
-      "published": "Mon, 23 Nov 2026 17:30:01 +0900",
-      "scraped_at": "2026-11-23T16:51:41.521Z"
-    },
-    {
-      "source_id": "yonhap",
-      "source_name": "연합뉴스",
-      "category": "국내 주식·증시",
-      "title": "브리즈바이오·인스페이스, 코스닥 상장예심 신청",
-      "url": "https://www.yna.co.kr/view/AKR20261123153800008",
-      "summary": "(서울=연합뉴스) 곽윤아 기자 = 한국거래소 코스닥시장본부는 브리즈바이오와 인스페이스의 상장예비심사 신청서를 접수했다고 23일 밝혔다.",
-      "published": "Mon, 23 Nov 2026 17:21:53 +0900",
-      "scraped_at": "2026-11-23T16:51:41.521Z"
-    },
-    {
-      "source_id": "yonhap",
-      "source_name": "연합뉴스",
-      "category": "국내 주식·증시",
-      "title": "금융위, 롯데카드에 10억원 과징금…유출위험 공시 불충분 판단",
-      "url": "https://www.yna.co.kr/view/AKR20261123149500002",
-      "summary": "(서울=연합뉴스) 김지연 기자 = 금융위원회는 23일 롯데카드가 작년 회사채 발행시 해킹에 따른 유출 위험을 제대로 공시하지 않았다는 이유로 과...",
-      "published": "Mon, 23 Nov 2026 17:17:37 +0900",
-      "scraped_at": "2026-11-23T16:51:41.521Z"
-    },
-    {
-      "source_id": "yonhap",
-      "source_name": "연합뉴스",
-      "category": "국내 주식·증시",
-      "title": "여야, 경제6단체 간담회…\"경제성과 확장\" vs \"악법폐지\"(종합)",
-      "url": "https://www.yna.co.kr/view/AKR20261123130051001",
-      "summary": "(서울=연합뉴스) 최평천 권희원 안정훈 기자 = 더불어민주당 한병도 원내대표와 국민의힘 정점식 원내대표는 23일 국회에서 경제6단체 부회장들을 ...",
-      "published": "Mon, 23 Nov 2026 17:04:41 +0900",
-      "scraped_at": "2026-11-23T16:51:41.521Z"
-    },
-    {
-      "source_id": "yonhap",
-      "source_name": "연합뉴스",
-      "category": "국내 주식·증시",
-      "title": "증시 급락에 국고채 금리 일제히↓…3년물 연 3.623%(종합)",
-      "url": "https://www.yna.co.kr/view/AKR20261123144651008",
-      "summary": "(서울=연합뉴스) 김태종 기자 = 국내 증시 하락의 영향 등으로 23일 국고채 금리가 일제히 하락했다.",
-      "published": "Mon, 23 Nov 2026 17:04:25 +0900",
-      "scraped_at": "2026-11-23T16:51:41.521Z"
-    },
-    {
-      "source_id": "yonhap",
-      "source_name": "연합뉴스",
-      "category": "국내 주식·증시",
-      "title": "이재근 KB금융 회장, 대학생·소상공인 간담회…취임 후 첫 행보",
-      "url": "https://www.yna.co.kr/view/AKR20261123146300002",
-      "summary": "(서울=연합뉴스) 이도흔 기자 = KB금융그룹은 이재근 신임 회장이 청년과 소상공인을 직접 만나 간담회를 하며 첫 공식 일정을 시작했다고 23일...",
-      "published": "Mon, 23 Nov 2026 16:55:35 +0900",
-      "scraped_at": "2026-11-23T16:51:41.521Z"
-    },
-    {
-      "source_id": "yonhap",
-      "source_name": "연합뉴스",
-      "category": "국내 주식·증시",
-      "title": "벡트로보틱스, 10억원 제3자배정 유상증자",
-      "url": "https://www.yna.co.kr/view/AKR20261123147000008",
-      "summary": "(서울=연합뉴스) 코스닥 상장사 벡트로보틱스[457600]는 운영자금 등 약 10억원을 조달하고자 제3자배정 유상증자를 결정했다고 23일 공시했...",
-      "published": "Mon, 23 Nov 2026 16:51:24 +0900",
-      "scraped_at": "2026-11-23T16:51:41.521Z"
-    },
-    {
-      "source_id": "yonhap",
-      "source_name": "연합뉴스",
-      "category": "국내 주식·증시",
-      "title": "NH증권, 맞춤형 투자전략 제공 'AI 로보어드바이저 서비스' 출시",
-      "url": "https://www.yna.co.kr/view/AKR20261123145100008",
-      "summary": "(서울=연합뉴스) 김태종 기자 = NH투자증권[005940]은 AI(인공지능)가 고객의 실제 투자 데이터를 분석해 맞춤형 주식 투자전략을 설계해...",
-      "published": "Mon, 23 Nov 2026 16:44:50 +0900",
-      "scraped_at": "2026-11-23T16:51:41.521Z"
-    },
-    {
-      "source_id": "yonhap",
-      "source_name": "연합뉴스",
-      "category": "국내 주식·증시",
-      "title": "\"과매도…최악의 경우 코스피 3,000 후반까지\" 리서치센터장 긴급진단(종합)",
-      "url": "https://www.yna.co.kr/view/AKR20261123075951008",
-      "summary": "(서울=연합뉴스) 정회인 김태종 고은지 김유아 김유향 기자 = 코스피가 23일 3% 넘게 급락하며 4,700선에 턱걸이 마감한 가운데 국내 주요...",
-      "published": "Mon, 23 Nov 2026 16:41:33 +0900",
-      "scraped_at": "2026-11-23T16:51:41.521Z"
-    },
-    {
-      "source_id": "yonhap",
-      "source_name": "연합뉴스",
-      "category": "국내 주식·증시",
-      "title": "국고채 금리 일제히 하락…3년물 연 3.623%",
-      "url": "https://www.yna.co.kr/view/AKR20261123144600008",
-      "summary": "(서울=연합뉴스) 23일 국고채 금리가 일제히 하락했다.",
-      "published": "Mon, 23 Nov 2026 16:40:53 +0900",
-      "scraped_at": "2026-11-23T16:51:41.521Z"
-    },
-    {
-      "source_id": "yonhap",
-      "source_name": "연합뉴스",
-      "category": "국내 주식·증시",
-      "title": "\"싸졌다고 더 샀는데\"…바닥이 어디? 개미들 잇단 급락에 비명(종합)",
-      "url": "https://www.yna.co.kr/view/AKR20261123094951008",
-      "summary": "(서울=연합뉴스) 김유아 곽윤아 김유향 기자 = \"이달 초 크게 떨어져서 반등을 기대하고 1천만원어치를 샀는데, 더 내려서 2주 만에 200만원...",
-      "published": "Mon, 23 Nov 2026 16:34:11 +0900",
-      "scraped_at": "2026-11-23T16:51:41.521Z"
-    },
-    {
-      "source_id": "yonhap",
-      "source_name": "연합뉴스",
-      "category": "국내 주식·증시",
-      "title": "삼전닉스, 6%대 급락하다 2~3% 하락 마감…3~4월 수준으로 후퇴(종합)",
-      "url": "https://www.yna.co.kr/view/AKR20261123037351008",
-      "summary": "(서울=연합뉴스) 김유향 기자 = 미국 증시가 급락한 가운데 삼성전자[005930]와 SK하이닉스[000660] 등 반도체 관련 종목들이 23일...",
-      "published": "Mon, 23 Nov 2026 16:32:49 +0900",
-      "scraped_at": "2026-11-23T16:51:41.521Z"
-    },
-    {
-      "source_id": "yonhap",
-      "source_name": "연합뉴스",
-      "category": "국내 주식·증시",
-      "title": "울산 차유리 조립업체 폐업 맞아 고용안정 대책 촉구",
-      "url": "https://www.yna.co.kr/view/AKR20261123135300057",
-      "summary": "(울산=연합뉴스) 장지현 기자 = 울산 한 자동차유리 조립업체가 폐업하며 노동자 20여명이 실직 위기에 놓였다며 현대자동차와 노동 당국, 지자체...",
-      "published": "Mon, 23 Nov 2026 16:30:08 +0900",
-      "scraped_at": "2026-11-23T16:51:41.521Z"
-    },
-    {
-      "source_id": "yonhap",
-      "source_name": "연합뉴스",
-      "category": "국내 주식·증시",
-      "title": "급락에 쪼그라든 코스피…고점 대비 반토막·올 수익률 11%로 뚝",
-      "url": "https://www.yna.co.kr/view/AKR20261123140200008",
-      "summary": "(서울=연합뉴스) 김유향 기자 = 코스피가 최근 잇달아 급락하면서 23일 4,700선까지 밀려났다.",
-      "published": "Mon, 23 Nov 2026 16:29:45 +0900",
-      "scraped_at": "2026-11-23T16:51:41.521Z"
-    },
-    {
-      "source_id": "yonhap",
-      "source_name": "연합뉴스",
-      "category": "국내 주식·증시",
-      "title": "'단지내 영어마을' 들어온다더니…경실련, 분양사기 사례 공개",
-      "url": "https://www.yna.co.kr/view/AKR20261123139300004",
-      "summary": "(서울=연합뉴스) 정지수 기자 = \"건설과 집으로 사기를 치면 몇천억, 몇조까지 부당이득을 취할 수 있기에 목숨을 걸고 사기를 칩니다. 굳어진 ...",
-      "published": "Mon, 23 Nov 2026 16:29:17 +0900",
-      "scraped_at": "2026-11-23T16:51:41.521Z"
-    },
-    {
-      "source_id": "yonhap",
-      "source_name": "연합뉴스",
-      "category": "국내 주식·증시",
-      "title": "우리증권, 첫 공모채 수요예측에 모집예정액 14배 몰려",
-      "url": "https://www.yna.co.kr/view/AKR20261123141200008",
-      "summary": "(서울=연합뉴스) 강수지 기자 = 우리투자증권의 첫 공모채 수요예측에서 모집예정액의 약 14배 자금이 몰렸다.",
-      "published": "Mon, 23 Nov 2026 16:27:14 +0900",
-      "scraped_at": "2026-11-23T16:51:41.521Z"
-    },
-    {
-      "source_id": "yonhap",
-      "source_name": "연합뉴스",
-      "category": "국내 주식·증시",
-      "title": "[전남광주소식] 앰코코리아, 24일 조선대서 채용설명회",
-      "url": "https://www.yna.co.kr/view/AKR20261123139600054",
-      "summary": "(전남광주=연합뉴스) 조선대학교 대학일자리플러스센터는 오는 24일 광주고용센터, 앰코코리아와 오는 '앰코코리아 취업특강 및 1대1 컨설팅'을 주...",
-      "published": "Mon, 23 Nov 2026 16:16:07 +0900",
-      "scraped_at": "2026-11-23T16:51:41.521Z"
-    },
-    {
-      "source_id": "yonhap",
-      "source_name": "연합뉴스",
-      "category": "국내 주식·증시",
-      "title": "코스피, 3%대 급락 4,700선 턱걸이…코스닥 2년만에 최저(종합)",
-      "url": "https://www.yna.co.kr/view/AKR20261123129851008",
-      "summary": "(서울=연합뉴스) 곽윤아 기자 = 코스피가 23일 3% 넘게 하락해 4,700선 초반으로 밀려났다.",
-      "published": "Mon, 23 Nov 2026 16:11:06 +0900",
-      "scraped_at": "2026-11-23T16:51:41.521Z"
-    },
-    {
-      "source_id": "yonhap",
-      "source_name": "연합뉴스",
-      "category": "국내 주식·증시",
-      "title": "환율, 글로벌 위험회피 심리에 상승…2주만에 장중 1,350원대",
-      "url": "https://www.yna.co.kr/view/AKR20261123133900002",
-      "summary": "(서울=연합뉴스) 이도흔 기자 = 원/달러 환율은 23일 글로벌 위험회피 심리가 고조된 가운데 국내 증시 급락과 외국인 자금 이탈 등의 영향으로...",
-      "published": "Mon, 23 Nov 2026 16:00:33 +0900",
-      "scraped_at": "2026-11-23T16:51:41.521Z"
-    },
-    {
-      "source_id": "yonhap",
-      "source_name": "연합뉴스",
-      "category": "국내 주식·증시",
-      "title": "\"중앙아시아 협력 확대하려면 언어·역사 아는 전문가 길러야\"",
-      "url": "https://www.yna.co.kr/view/AKR20261123064200371",
-      "summary": "(용인=연합뉴스) 박현수 기자 = \"한국과 중앙아시아의 관계가 깊어지는 만큼 서로를 이해하는 지식도 함께 쌓였으면 합니다.\"",
-      "published": "Mon, 23 Nov 2026 16:00:16 +0900",
-      "scraped_at": "2026-11-23T16:51:41.521Z"
-    },
-    {
-      "source_id": "yonhap",
-      "source_name": "연합뉴스",
-      "category": "국내 주식·증시",
-      "title": "AI로 고독사 예방하는 한전…재경부, 혁신 현장 찾았다",
-      "url": "https://www.yna.co.kr/view/AKR20261123126600002",
-      "summary": "(세종=연합뉴스) 송정은 기자 = 재정경제부는 지난달 말 '공공기관 인공지능(AI) 혁신 챌린지'에서 최우수상을 받은 전남 나주 한국전력공사를 ...",
-      "published": "Mon, 23 Nov 2026 16:00:00 +0900",
-      "scraped_at": "2026-11-23T16:51:41.521Z"
-    },
-    {
-      "source_id": "yonhap",
-      "source_name": "연합뉴스",
-      "category": "국내 주식·증시",
-      "title": "구글, K-공간 이니셔티브 출범…국내 공간정보기업 지원한다",
-      "url": "https://www.yna.co.kr/view/AKR20261123117500017",
-      "summary": "(서울=연합뉴스) 오지은 기자 = 구글코리아가 국내 우수 공간정보 기업에 대한 투자와 글로벌 진출을 돕는 'K-공간 이니셔티브'를 출범한다고 2...",
-      "published": "Mon, 23 Nov 2026 15:53:41 +0900",
-      "scraped_at": "2026-11-23T16:51:41.521Z"
-    },
-    {
-      "source_id": "yonhap",
-      "source_name": "연합뉴스",
-      "category": "국내 주식·증시",
-      "title": "의료기기 업체 미라셀, 코넥스시장 신규상장 신청",
-      "url": "https://www.yna.co.kr/view/AKR20261123132600008",
-      "summary": "(서울=연합뉴스) 김유아 기자 = 한국거래소는 의료기기 제조업체 미라셀의 코넥스 시장 신규 상장 신청서를 접수했다고 23일 밝혔다.",
-      "published": "Mon, 23 Nov 2026 15:48:27 +0900",
-      "scraped_at": "2026-11-23T16:51:41.521Z"
-    },
-    {
-      "source_id": "yonhap",
-      "source_name": "연합뉴스",
-      "category": "국내 주식·증시",
-      "title": "한화오션 하청노동자, 노동부 장관 면담…\"교섭 물꼬 터달라\"",
-      "url": "https://www.yna.co.kr/view/AKR20261123132100052",
-      "summary": "(거제=연합뉴스) 정종호 기자 = 원청에 단체교섭을 요구하며 농성을 이어오고 있는 한화오션 하청노동자들이 23일 김영훈 고용노동부 장관과 면담하...",
-      "published": "Mon, 23 Nov 2026 15:48:06 +0900",
-      "scraped_at": "2026-11-23T16:51:41.521Z"
-    },
-    {
-      "source_id": "yonhap",
-      "source_name": "연합뉴스",
-      "category": "국내 주식·증시",
-      "title": "[전남광주소식] 앰코코리아, 지역 직업계고 대상 채용설명회",
-      "url": "https://www.yna.co.kr/view/AKR20261123132300054",
-      "summary": "(전남광주=연합뉴스) 전남광주통합특별시교육청은 23일 전남광주 나주시 듀플렉스레지던스호텔에서 지역 직업계고 58개 학교 취업 업무 담당자를 대상...",
-      "published": "Mon, 23 Nov 2026 15:47:26 +0900",
-      "scraped_at": "2026-11-23T16:51:41.521Z"
-    },
-    {
-      "source_id": "bloomberg",
-      "source_name": "Bloomberg",
-      "category": "글로벌 시장",
-      "title": "Nigeria’s Naira Weakens With Investors Wary of Election Upset",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-23/nigeria-s-naira-weakens-with-investors-wary-of-election-upset",
-      "summary": "Nigeria’s naira is seeing increasing volatility as uncertainty over next year’s election and expectations of higher US interest rates see investors shift away from the West African nation.",
-      "published": "Mon, 23 Nov 2026 16:46:21 GMT",
-      "scraped_at": "2026-11-23T16:51:41.928Z"
-    },
-    {
-      "source_id": "bloomberg",
-      "source_name": "Bloomberg",
-      "category": "글로벌 시장",
-      "title": "Prediction Market Rule from CFTC Under White House Review",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-23/prediction-market-rule-from-cftc-under-white-house-review",
-      "summary": "A final rule to bring more clarity to prediction market contracts is under review by the White House, as US regulators look to provide more guardrails for the multibillion-dollar industry.",
-      "published": "Mon, 23 Nov 2026 16:36:51 GMT",
-      "scraped_at": "2026-11-23T16:51:41.928Z"
-    },
-    {
-      "source_id": "bloomberg",
-      "source_name": "Bloomberg",
-      "category": "글로벌 시장",
-      "title": "Braskem, Creditors Reach Deal on Out-of-Court Debt Revamp",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-23/braskem-creditors-reach-deal-on-out-of-court-debt-revamp",
-      "summary": "Braskem SA and its creditors have reached an agreement on the main terms of an out-of-court restructuring deal, a key step in the Brazilian petrochemical giant’s efforts to rework its debt after months of tense negotiations.",
-      "published": "Mon, 23 Nov 2026 16:25:27 GMT",
-      "scraped_at": "2026-11-23T16:51:41.928Z"
-    },
-    {
-      "source_id": "bloomberg",
-      "source_name": "Bloomberg",
-      "category": "글로벌 시장",
-      "title": "UBS, Barclays Stuck With €1.2 Billion Debt as Irca Deal Unravels",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-23/ubs-barclays-stuck-with-1-2-billion-debt-as-irca-deal-unravels",
-      "summary": "UBS Group AG and Barclays Plc are among banks that have been stuck with €1.2 billion ($1.3 billion) of committed financing following CVC Capital Partners’ withdrawal from the acquisition of Irca SpA.",
-      "published": "Mon, 23 Nov 2026 16:23:40 GMT",
-      "scraped_at": "2026-11-23T16:51:41.928Z"
-    },
-    {
-      "source_id": "bloomberg",
-      "source_name": "Bloomberg",
-      "category": "글로벌 시장",
-      "title": "Analyst Backs Huang’s Return, Cautiously",
-      "url": "https://www.bloomberg.com/news/videos/2026-11-23/analyst-backs-huang-s-return-cautiously-video",
-      "summary": "Pierre Ferragu, New Street Research Global Team head of technology infrastructure joined Bloomberg Open Interest to weigh in on Nvidia’s board bringing Jensen Huang back, whether the decision protects shareholders or dents the board’s credibility, and what the ongoing investigation could mean. (Sour",
-      "published": "Mon, 23 Nov 2026 16:16:15 GMT",
-      "scraped_at": "2026-11-23T16:51:41.928Z"
-    },
-    {
-      "source_id": "bloomberg",
-      "source_name": "Bloomberg",
-      "category": "글로벌 시장",
-      "title": "US, UK Firms Cut FX Hedges to Lowest Since 2024 Amid Losses",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-23/us-uk-firms-cut-fx-hedges-to-lowest-since-2024-as-losses-jump",
-      "summary": "Companies in the US and UK scaled back their currency hedges in the third quarter by the most in more than two years, even as they saw losses from unprotected currency volatility rise, an industry survey shows.",
-      "published": "Mon, 23 Nov 2026 12:00:00 GMT",
-      "scraped_at": "2026-11-23T16:51:41.928Z"
-    },
-    {
-      "source_id": "bloomberg",
-      "source_name": "Bloomberg",
-      "category": "글로벌 시장",
-      "title": "Ukraine Hits Russian Oil Refinery as 15 Attacked This Month",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-23/small-refinery-in-southern-russia-halts-operations-after-attack",
-      "summary": "Ukraine said it hit yet another Russian refinery, this time striking a major fuel-producing plant in the Perm region, as the two countries continued to trade attacks on each other’s energy infrastructure.",
-      "published": "Mon, 23 Nov 2026 11:30:44 GMT",
-      "scraped_at": "2026-11-23T16:51:41.928Z"
-    },
-    {
-      "source_id": "bloomberg",
-      "source_name": "Bloomberg",
-      "category": "글로벌 시장",
-      "title": "Credit Heads ‘Swivel’ as Huang Return Ignites Tech Debt Rally",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-23/credit-heads-swivel-as-huang-return-ignites-tech-debt-rally",
-      "summary": "Corporate-debt markets rallied globally on Monday, with US fear gauges improving the most in months and technology firms’ bonds rebounding, after Nvidia Corp.’s board reinstated Jensen Huang as chief executive officer.",
-      "published": "Mon, 23 Nov 2026 15:56:17 GMT",
-      "scraped_at": "2026-11-23T16:51:41.928Z"
-    },
-    {
-      "source_id": "bloomberg",
-      "source_name": "Bloomberg",
-      "category": "글로벌 시장",
-      "title": "Canadian Stocks Recover as Huang’s Return Fuels Metals, Tech",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-23/canadian-stocks-recover-as-huang-s-return-fuels-metals-tech",
-      "summary": "Canadian stocks staged a sharp rebound on Monday, fueled by surging precious metals and technology stocks, after Nvidia Corp. reinstated Jensen Huang as its chief executive officer.",
-      "published": "Mon, 23 Nov 2026 15:50:34 GMT",
-      "scraped_at": "2026-11-23T16:51:41.928Z"
-    },
-    {
-      "source_id": "bloomberg",
-      "source_name": "Bloomberg",
-      "category": "글로벌 시장",
-      "title": "Anthropic Shares Fluctuate as AI Sector Rallies on Nvidia CEO Return",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-23/anthropic-shares-churn-defying-ai-trade-rally-on-huang-s-return",
-      "summary": "Anthropic PBC shares turned negative in early Monday trading, with the artificial intelligence lab lagging behind the rest of the sector’s rebound following the reinstatement of Nvidia Corp.’s Jensen Huang.",
-      "published": "Mon, 23 Nov 2026 14:51:48 GMT",
-      "scraped_at": "2026-11-23T16:51:41.928Z"
-    },
-    {
-      "source_id": "bloomberg",
-      "source_name": "Bloomberg",
-      "category": "글로벌 시장",
-      "title": "Woolworths Investors Reject Pay Report in Shareholder Rebuke",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-23/woolworths-investors-reject-pay-report-in-shareholder-rebuke",
-      "summary": "Shareholders in Woolworths Holdings Ltd. overwhelmingly rejected the South African retailer’s remuneration report, delivering a sharp rebuke over executive pay as new rules give investors greater say over compensation.",
-      "published": "Mon, 23 Nov 2026 15:45:38 GMT",
-      "scraped_at": "2026-11-23T16:51:41.928Z"
-    },
-    {
-      "source_id": "bloomberg",
-      "source_name": "Bloomberg",
-      "category": "글로벌 시장",
-      "title": "AI-Linked Stocks Take Off as Nvidia Brings Back ‘Black Jacket’",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-23/ai-linked-stocks-take-off-after-nvidia-reinstates-jensen-huang",
-      "summary": "Shares of companies tied to artificial intelligence surged Monday after Nvidia Corp. reinstated Jensen Huang as president and chief executive officer, effective immediately.",
-      "published": "Mon, 23 Nov 2026 15:04:13 GMT",
-      "scraped_at": "2026-11-23T16:51:41.928Z"
-    },
-    {
-      "source_id": "bloomberg",
-      "source_name": "Bloomberg",
-      "category": "글로벌 시장",
-      "title": "Stellantis Quits Auto Racing as CEO Ramps Up Cost Cuts",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-23/stellantis-pulls-out-of-auto-racing-as-ceo-ramps-up-cost-cuts",
-      "summary": "Stellantis NV is withdrawing from auto racing, as the car manufacturer pushes ahead with cost cuts and a turnaround plan that’s struggling to win over investors.",
-      "published": "Mon, 23 Nov 2026 14:45:00 GMT",
-      "scraped_at": "2026-11-23T16:51:41.928Z"
-    },
-    {
-      "source_id": "bloomberg",
-      "source_name": "Bloomberg",
-      "category": "글로벌 시장",
-      "title": "Tech Companies Are Getting More Creative to Raise Billions",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-23/tech-companies-are-getting-more-creative-to-raise-billions",
-      "summary": "The biggest tech companies are increasingly finding that to borrow the hundreds of billions of dollars they want to fund artificial intelligence investments, they need to get creative.",
-      "published": "Mon, 23 Nov 2026 12:00:00 GMT",
-      "scraped_at": "2026-11-23T16:51:41.928Z"
-    },
-    {
-      "source_id": "bloomberg",
-      "source_name": "Bloomberg",
-      "category": "글로벌 시장",
-      "title": "Poland’s IPO Rush Builds as Defense Firms Join Listings Wave",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-23/poland-s-ipo-rush-builds-as-defense-firms-join-listings-wave",
-      "summary": "Poland’s IPO revival is gathering momentum, as companies tied to the country’s record military buildup bolster the listings pipeline.",
-      "published": "Mon, 23 Nov 2026 13:08:47 GMT",
-      "scraped_at": "2026-11-23T16:51:41.928Z"
-    },
-    {
-      "source_id": "bloomberg",
-      "source_name": "Bloomberg",
-      "category": "글로벌 시장",
-      "title": "US Business Activity Expands at Slowest Pace in Four Months",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-23/us-business-activity-expands-at-slowest-pace-in-four-months",
-      "summary": "US business activity expanded at the slowest pace in four months as high prices, shipping delays and capacity constraints weighed on factory owners and service providers.",
-      "published": "Mon, 23 Nov 2026 14:45:00 GMT",
-      "scraped_at": "2026-11-23T16:51:41.928Z"
     }
   ]
 }
