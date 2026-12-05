@@ -1,6 +1,226 @@
 {
-  "updated_at": "2026-12-05T09:57:59.240Z",
+  "updated_at": "2026-12-05T18:36:59.478Z",
   "articles": [
+    {
+      "source_id": "hankyung",
+      "source_name": "한국경제",
+      "category": "거시경제·금리·환율",
+      "title": "평균소득 7587만원의 착시…상위 20%가 전체 소득 절반 차지",
+      "url": "https://www.hankyung.com/article/2026120514747",
+      "summary": "",
+      "published": "Sat, 05 Dec 2026 20:48:37 +0900",
+      "scraped_at": "2026-12-05T18:36:51.740Z"
+    },
+    {
+      "source_id": "hankyung",
+      "source_name": "한국경제",
+      "category": "거시경제·금리·환율",
+      "title": "'물 반 참치 반'이면 뭐하나…손도 못 대던 어민들 '희소식'",
+      "url": "https://www.hankyung.com/article/2026120514387",
+      "summary": "",
+      "published": "Sat, 05 Dec 2026 20:03:54 +0900",
+      "scraped_at": "2026-12-05T18:36:51.740Z"
+    },
+    {
+      "source_id": "hankyung",
+      "source_name": "한국경제",
+      "category": "거시경제·금리·환율",
+      "title": "명품도 위스키도 '파격 세일'…한국인 '쇼핑성지' 문 닫는다 [류은혁의 유통기한]",
+      "url": "https://www.hankyung.com/article/202612040864i",
+      "summary": "",
+      "published": "Sat, 05 Dec 2026 20:00:01 +0900",
+      "scraped_at": "2026-12-05T18:36:51.740Z"
+    },
+    {
+      "source_id": "mk",
+      "source_name": "매일경제",
+      "category": "산업·기업 이슈",
+      "title": "북미 정상 만남 불발 뒤 김정은 방중설…국정원 “여러 동향을 주시 중”",
+      "url": "https://www.mk.co.kr/news/politics/12220670",
+      "summary": "국가정보원은 28일 김정은 북한 국무위원장의 추가 방중이 임박했다는 보도와 관련해 “여러 동향을 주시 중”이라고 밝혔다. 또한, 김 위원장의 방중 여부나 시점에 대해서는 구체적으로..",
+      "published": "Sat, 28 Nov 2026 10:47:34 +09:00",
+      "scraped_at": "2026-12-05T18:36:55.622Z"
+    },
+    {
+      "source_id": "yonhap",
+      "source_name": "연합뉴스",
+      "category": "국내 주식·증시",
+      "title": "웅진씽크빅, 해킹으로 고객 자녀 이름 등 개인정보 212건 유출",
+      "url": "https://www.yna.co.kr/view/AKR20261205049800030",
+      "summary": "(서울=연합뉴스) 이상서 기자 = 웅진씽크빅[095720]에서 해킹 공격으로 인해 고객과 교사 등의 개인정보 200여건이 유출되는 사고가 발생했...",
+      "published": "Sat, 5 Dec 2026 19:29:54 +0900",
+      "scraped_at": "2026-12-05T18:36:56.840Z"
+    },
+    {
+      "source_id": "yonhap",
+      "source_name": "연합뉴스",
+      "category": "국내 주식·증시",
+      "title": "국내 연안 참다랑어 어획량 늘린다…대형어 쿼터 75.8% 확대",
+      "url": "https://www.yna.co.kr/view/AKR20261204169900051",
+      "summary": "(부산=연합뉴스) 이영재 기자 = 기후 변화로 국내 연안에서 참다랑어가 눈에 띄게 증가했음에도 국가별 연간 어획 쿼터 제한에 막혀 속앓이해온 어...",
+      "published": "Sat, 5 Dec 2026 19:27:34 +0900",
+      "scraped_at": "2026-12-05T18:36:56.840Z"
+    },
+    {
+      "source_id": "bloomberg",
+      "source_name": "Bloomberg",
+      "category": "글로벌 시장",
+      "title": "Pointed! Bloomberg’s Weekly News Quiz For Risk-Takers",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-05/pointed-bloomberg-s-weekly-news-quiz-for-risk-takers-video",
+      "summary": "Pointed offers a strategic twist to the news quiz format, testing not just players’ knowledge of the news but also their confidence in their answers. Join Bloomberg’s Lisa Mateo, Christina Ruffini and Tim Stenovec as they play and check out the quiz for yourself at Bloomberg.com (Source: Bloomberg)",
+      "published": "Sat, 05 Dec 2026 16:26:55 GMT",
+      "scraped_at": "2026-12-05T18:36:57.217Z"
+    },
+    {
+      "source_id": "bloomberg",
+      "source_name": "Bloomberg",
+      "category": "글로벌 시장",
+      "title": "By The Way: Headlines You May Have Missed",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-05/by-the-way-headlines-you-may-have-missed-video",
+      "summary": "Ad space on your family home walls, co-owning a home with friends, and location tracking in relationships: Join Lisa Mateo, Christina Ruffini and Tim Stenovec for a roundup of headlines you may have missed, but gotta see. (Source: Bloomberg)",
+      "published": "Sat, 05 Dec 2026 16:23:17 GMT",
+      "scraped_at": "2026-12-05T18:36:57.217Z"
+    },
+    {
+      "source_id": "bloomberg",
+      "source_name": "Bloomberg",
+      "category": "글로벌 시장",
+      "title": "Old Bitcoin Wallets Move $1.2 Billion, Rattling Crypto Market",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-05/old-bitcoin-wallets-move-1-2-billion-rattling-crypto-market",
+      "summary": "Sudden movement in some of the oldest Bitcoin in existence is stirring fears over the cryptocurrency’s long-term security, rattling a market already walloped by newfound artificial intelligence threats.",
+      "published": "Sat, 05 Dec 2026 16:00:06 GMT",
+      "scraped_at": "2026-12-05T18:36:57.217Z"
+    },
+    {
+      "source_id": "bloomberg",
+      "source_name": "Bloomberg",
+      "category": "글로벌 시장",
+      "title": "Supreme Court Weighs Gun Bans and Deportation Rules",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-05/supreme-court-weighs-gun-bans-and-deportation-rules-video",
+      "summary": "Bloomberg News Supreme Court reporter Greg Stohr joins hosts Christina Ruffini and Tim Stenovec on Bloomberg This Weekend to discuss the court’s refusal to halt the scheduled execution of the Fort Hood shooter and its consideration of state bans on semiautomatic rifles. He also examines an upcoming ",
+      "published": "Sat, 05 Dec 2026 15:54:36 GMT",
+      "scraped_at": "2026-12-05T18:36:57.217Z"
+    },
+    {
+      "source_id": "bloomberg",
+      "source_name": "Bloomberg",
+      "category": "글로벌 시장",
+      "title": "Turnberry’s Soffer Says Art Basel Miami Has Helped Transform City",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-05/turnberry-s-soffer-art-basel-miami-helps-transform-city-video",
+      "summary": "Jackie Soffer, chief executive officer of Turnberry Associates, spoke to Bloomberg’s Lisa Abramowicz at New Voices in Miami about how she infuses art and culture into her real estate development projects and at the Aventura Mall. (Source: Bloomberg)",
+      "published": "Sat, 05 Dec 2026 15:38:35 GMT",
+      "scraped_at": "2026-12-05T18:36:57.217Z"
+    },
+    {
+      "source_id": "bloomberg",
+      "source_name": "Bloomberg",
+      "category": "글로벌 시장",
+      "title": "Former Ambassadors Weigh Trump’s Global Strategy",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-05/former-ambassadors-weigh-trump-s-global-strategy-video",
+      "summary": "On Bloomberg This Weekend, former US Ambassador to the European Union Gordon Sondland and former US Ambassador to NATO Julianne Smith discuss President Donald Trump’s foreign policy, including negotiations over Ukraine, tensions with Russia and uncertainty surrounding the conflict with Iran. Speakin",
+      "published": "Sat, 05 Dec 2026 15:11:25 GMT",
+      "scraped_at": "2026-12-05T18:36:57.217Z"
+    },
+    {
+      "source_id": "bloomberg",
+      "source_name": "Bloomberg",
+      "category": "글로벌 시장",
+      "title": "How a $1 Trillion Fund Thinks About Investing for Generations",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-05/how-a-1-trillion-fund-thinks-about-investing-video",
+      "summary": "GIC manages over $1 trillion in Singapore's currency reserves, with a mandate to invest globally across generations, not quarters. CEO Chow Kiat Lim explains how the fund thinks about AI, why it put $4.5 billion into Anthropic, and why it also owns a short-line railroad that's been around for over 2",
+      "published": "Sat, 05 Dec 2026 15:03:56 GMT",
+      "scraped_at": "2026-12-05T18:36:57.217Z"
+    },
+    {
+      "source_id": "bloomberg",
+      "source_name": "Bloomberg",
+      "category": "글로벌 시장",
+      "title": "Miami Finance Growth Filling New Towers: BofA’s Kiremidjian",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-05/miami-finance-growth-filling-new-towers-video",
+      "summary": "Seta Kiremidjian, head of global markets for Southern US at Bank of America. She spoke to Bloomberg’s Lisa Abramowicz at New Voices in Miami about the wealth migration into South Florida and how that growth is likely to continue in coming years as the region becomes a financial hub. (Source: Bloombe",
+      "published": "Sat, 05 Dec 2026 14:57:41 GMT",
+      "scraped_at": "2026-12-05T18:36:57.217Z"
+    },
+    {
+      "source_id": "bloomberg",
+      "source_name": "Bloomberg",
+      "category": "글로벌 시장",
+      "title": "Americans Are Stacking Buy Now, Pay Later Loans",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-05/americans-are-stacking-buy-now-pay-later-loans-video",
+      "summary": "Bloomberg News reporter Josyana Joshua joins hosts Christina Ruffini and Tim Stenovec on Bloomberg This Weekend to explain how Americans are increasingly stacking buy now, pay later loans to cover everyday expenses, including groceries, utilities and rent. She examines how overlapping payment schedu",
+      "published": "Sat, 05 Dec 2026 14:43:32 GMT",
+      "scraped_at": "2026-12-05T18:36:57.217Z"
+    },
+    {
+      "source_id": "bloomberg",
+      "source_name": "Bloomberg",
+      "category": "글로벌 시장",
+      "title": "Arini Hedge Fund Losses Deepen to 35% After November Declines",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-05/arini-hedge-fund-losses-deepen-to-35-after-november-declines",
+      "summary": "Losses at Arini Capital Management’s main hedge fund continued in November, taking declines to 35% for the year, according to a person familiar with the matter.",
+      "published": "Sat, 05 Dec 2026 14:14:24 GMT",
+      "scraped_at": "2026-12-05T18:36:57.217Z"
+    },
+    {
+      "source_id": "bloomberg",
+      "source_name": "Bloomberg",
+      "category": "글로벌 시장",
+      "title": "Midwest Steel Hub Gets More Pollution Under Trump",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-05/midwest-steel-hub-gets-more-pollution-under-trump",
+      "summary": "In Gary, Indiana, the city’s industrial base is a source of pride, but also of contamination. Tougher US pollution controls for steel and iron plants were set to help, but Trump officials in 2025 postponed them. Bloomberg’s Leslie Kaufman speaks to Gary residents to explain the repercussion of those",
+      "published": "Sat, 05 Dec 2026 13:43:31 GMT",
+      "scraped_at": "2026-12-05T18:36:57.217Z"
+    },
+    {
+      "source_id": "bloomberg",
+      "source_name": "Bloomberg",
+      "category": "글로벌 시장",
+      "title": "Trump’s Defense Vision Meets a Divided Congress",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-05/trump-s-defense-vision-meets-a-divided-congress-video",
+      "summary": "On Bloomberg This Weekend, David Gura reports from the Reagan National Defense Forum on President Donald Trump’s push for a $1.5 trillion defense budget, his focus on AI chips in the US rivalry with China and his selection of Mike Waltz as press secretary. Gura, a host of Bloomberg This Weekend alon",
+      "published": "Sat, 05 Dec 2026 13:15:27 GMT",
+      "scraped_at": "2026-12-05T18:36:57.217Z"
+    },
+    {
+      "source_id": "bloomberg",
+      "source_name": "Bloomberg",
+      "category": "글로벌 시장",
+      "title": "Nvidia Should 'Take Lumps and Get On With It': Former IBM CEO",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-05/what-the-nvidia-saga-means-for-corporate-governance-video",
+      "summary": "Former IBM CEO Sam Palmisano and Lise Buyer of Class V Group discuss what went wrong with Nvidia's corporate governance, why the board should have had a succession plan, and what the fallout means for AI companies like Anthropic and OpenAI. (Source: Bloomberg)",
+      "published": "Sat, 05 Dec 2026 13:03:02 GMT",
+      "scraped_at": "2026-12-05T18:36:57.217Z"
+    },
+    {
+      "source_id": "bloomberg",
+      "source_name": "Bloomberg",
+      "category": "글로벌 시장",
+      "title": "Keeping the UK’s Lights On Is Getting Harder and Costlier",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-05/keeping-the-uk-s-lights-on-is-getting-harder-and-costlier",
+      "summary": "Late last month, after the UK’s power grid operator declared electricity supplies were secure for the winter, the country’s energy minister privately pressed for evidence.",
+      "published": "Sat, 05 Dec 2026 10:59:54 GMT",
+      "scraped_at": "2026-12-05T18:36:57.217Z"
+    },
+    {
+      "source_id": "bloomberg",
+      "source_name": "Bloomberg",
+      "category": "글로벌 시장",
+      "title": "Indian-Flagged Tanker Attacked Off UAE Port, Crew Safe",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-05/indian-flagged-tanker-attacked-off-uae-port-crew-safe",
+      "summary": "An Indian-flagged tanker carrying crude oil was targeted by an unidentified projectile near the United Arab Emirates’ Fujairah port, raising fresh concerns over the safety of commercial shipping in the region.",
+      "published": "Sat, 05 Dec 2026 10:35:45 GMT",
+      "scraped_at": "2026-12-05T18:36:57.217Z"
+    },
+    {
+      "source_id": "bloomberg",
+      "source_name": "Bloomberg",
+      "category": "글로벌 시장",
+      "title": "Philippines Central Bank Says May Raise Benchmark Rate Further",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-05/philippines-central-bank-says-may-raise-benchmark-rate-further",
+      "summary": "Philippines Central Bank Governor Eli Remolona said monetary authorities may raise the key interest rate further during a meeting later this month, but the extent will depend on how they view recent data.",
+      "published": "Sat, 05 Dec 2026 09:45:02 GMT",
+      "scraped_at": "2026-12-05T18:36:57.217Z"
+    },
     {
       "source_id": "hankyung",
       "source_name": "한국경제",
@@ -8060,176 +8280,6 @@
       "summary": "Nigeria’s central bank is targeting the launch of a repo and overnight index swap market in the first quarter of 2027, as it seeks to strengthen liquidity management and improve the transmission of policy decisions.",
       "published": "Sat, 28 Nov 2026 14:39:36 GMT",
       "scraped_at": "2026-11-28T22:17:37.992Z"
-    },
-    {
-      "source_id": "hankyung",
-      "source_name": "한국경제",
-      "category": "거시경제·금리·환율",
-      "title": "개미 10명 중 7명 손실 봤는데…고개 드는 '코스피 바닥론'",
-      "url": "https://www.hankyung.com/article/2026112862667",
-      "summary": "",
-      "published": "Sat, 28 Nov 2026 21:51:04 +0900",
-      "scraped_at": "2026-11-28T14:45:28.791Z"
-    },
-    {
-      "source_id": "hankyung",
-      "source_name": "한국경제",
-      "category": "거시경제·금리·환율",
-      "title": "금요일 퇴근하고 바로 상하이 간다…강원도민에 '희소식'",
-      "url": "https://www.hankyung.com/article/202611274274g",
-      "summary": "",
-      "published": "Sat, 28 Nov 2026 17:00:03 +0900",
-      "scraped_at": "2026-11-28T14:45:28.791Z"
-    },
-    {
-      "source_id": "hankyung",
-      "source_name": "한국경제",
-      "category": "거시경제·금리·환율",
-      "title": "\"은퇴 후 어디서 살까\"…세계 실버타운에서 찾는 노후의 답",
-      "url": "https://www.hankyung.com/article/202611262546i",
-      "summary": "",
-      "published": "Sat, 28 Nov 2026 15:00:06 +0900",
-      "scraped_at": "2026-11-28T14:45:28.791Z"
-    },
-    {
-      "source_id": "mk",
-      "source_name": "매일경제",
-      "category": "산업·기업 이슈",
-      "title": "북한 노후 전투기 포착됐다…北 북창 공군기지에 무슨 일이",
-      "url": "https://www.mk.co.kr/news/politics/12220727",
-      "summary": "북한이 평안남도 북창 공군기지의 대규모 개보수 공사를 마치고 운영을 재개한 정황이 포착됐다. 27일(현지시간) 미국의 북한 전문매체 NK뉴스에 따르면 민간 위성업체 플래닛랩스의 위..",
-      "published": "Sat, 28 Nov 2026 17:03:26 +09:00",
-      "scraped_at": "2026-11-28T14:45:32.464Z"
-    },
-    {
-      "source_id": "mk",
-      "source_name": "매일경제",
-      "category": "산업·기업 이슈",
-      "title": "北, 인공기 가로세로 비율 2:1 → 1.65:1",
-      "url": "https://www.mk.co.kr/news/politics/12208253",
-      "summary": "북한이 지난 3월 헌법 개정을 통해 국기인 '인공기(홍람오각별기)'의 가로세로 비율을 기존 2대1에서 1.65대1로 바꾼 것으로 13일 파악됐다. 북한이 국기의 비율을 변경한 것은..",
-      "published": "Fri, 13 Nov 2026 17:31:11 +09:00",
-      "scraped_at": "2026-11-28T14:45:32.464Z"
-    },
-    {
-      "source_id": "yonhap",
-      "source_name": "연합뉴스",
-      "category": "국내 주식·증시",
-      "title": "판교신도시 개발 추진한 김윤기 전 건교부 장관 별세",
-      "url": "https://www.yna.co.kr/view/AKR20261128046500505",
-      "summary": "(서울=연합뉴스) 이충원 기자 = 김대중 정부에서 판교신도시 건설 추진을 본격화한 김윤기(金允起) 전 건설교통부 장관이 27일 오후 5시 22분...",
-      "published": "Sat, 28 Nov 2026 18:46:07 +0900",
-      "scraped_at": "2026-11-28T14:45:33.897Z"
-    },
-    {
-      "source_id": "yonhap",
-      "source_name": "연합뉴스",
-      "category": "국내 주식·증시",
-      "title": "상파울루 국제관계국장 \"기술, 고립 아닌 연결·성장 위한 도구\"",
-      "url": "https://www.yna.co.kr/view/AKR20261128043800371",
-      "summary": "(상파울루=연합뉴스) 성도현 기자 = \"기술은 사람을 대체하거나 사람을 주변 현실에서 고립시키는 도구가 아니라, 타인과 관계를 맺도록 연결하고 ...",
-      "published": "Sat, 28 Nov 2026 18:08:05 +0900",
-      "scraped_at": "2026-11-28T14:45:33.897Z"
-    },
-    {
-      "source_id": "yonhap",
-      "source_name": "연합뉴스",
-      "category": "국내 주식·증시",
-      "title": "韓총리, 삼전·하이닉스에 \"채용 많이 해달라\"…청년간담회도",
-      "url": "https://www.yna.co.kr/view/AKR20261128043500001",
-      "summary": "(서울=연합뉴스) 황윤기 기자 = 한성숙 국무총리는 28일 청년들의 취업 현실을 점검하고 삼성전자·SK하이닉스 등 대기업 관계자들에게 채용을 늘...",
-      "published": "Sat, 28 Nov 2026 17:37:33 +0900",
-      "scraped_at": "2026-11-28T14:45:33.897Z"
-    },
-    {
-      "source_id": "yonhap",
-      "source_name": "연합뉴스",
-      "category": "국내 주식·증시",
-      "title": "분당 재건축 선도지구 8곳 \"재초환 조속 폐지\" 공동성명",
-      "url": "https://www.yna.co.kr/view/AKR20261128042900003",
-      "summary": "(서울=연합뉴스) 임기창 기자 = 1기 신도시 재건축에 참여하는 경기 성남시 분당구 선도지구 대표들이 재건축 초과이익 환수제(재초환)의 조속한 ...",
-      "published": "Sat, 28 Nov 2026 17:34:23 +0900",
-      "scraped_at": "2026-11-28T14:45:33.897Z"
-    },
-    {
-      "source_id": "bloomberg",
-      "source_name": "Bloomberg",
-      "category": "글로벌 시장",
-      "title": "Travel Demand Holds Despite Higher Prices",
-      "url": "https://www.bloomberg.com/news/videos/2026-11-28/travel-demand-holds-despite-higher-prices-video",
-      "summary": "Travelers are heading into 2027 facing higher airfares and hotel rates, as strong demand boosts cruises and changing travel patterns put pressure on theme parks. On Bloomberg This Weekend, senior credit analyst of Bloomberg Intelligence Jody Lurie and aviation and travel correspondent at Flighty Kat",
-      "published": "Sat, 28 Nov 2026 14:08:59 GMT",
-      "scraped_at": "2026-11-28T14:45:34.277Z"
-    },
-    {
-      "source_id": "bloomberg",
-      "source_name": "Bloomberg",
-      "category": "글로벌 시장",
-      "title": "Higher Prices Test Holiday Shoppers",
-      "url": "https://www.bloomberg.com/news/videos/2026-11-28/higher-prices-test-holiday-shoppers-video",
-      "summary": "Holiday sales are expected to rise this season, but inflation means shoppers may be spending more without bringing home more goods, while value and convenience remain key drivers. On Bloomberg This Weekend, Bloomberg Intelligence Senior Retail Analyst Poonam Goyal tells hosts David Gura and Christin",
-      "published": "Sat, 28 Nov 2026 13:04:58 GMT",
-      "scraped_at": "2026-11-28T14:45:34.277Z"
-    },
-    {
-      "source_id": "bloomberg",
-      "source_name": "Bloomberg",
-      "category": "글로벌 시장",
-      "title": "India’s SEBI Weighs Exchange Platform for Pre-IPO Shares",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-28/india-s-sebi-weighs-exchange-platform-for-pre-ipo-shares",
-      "summary": "India’s markets regulator is weighing a specialized trading platform as part of efforts to rein in the grey market for shares of companies headed for initial public offerings.",
-      "published": "Sat, 28 Nov 2026 11:56:38 GMT",
-      "scraped_at": "2026-11-28T14:45:34.277Z"
-    },
-    {
-      "source_id": "bloomberg",
-      "source_name": "Bloomberg",
-      "category": "글로벌 시장",
-      "title": "Modi Nears Majority Needed to Increase India’s Parliament Seats",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-28/modi-nears-majority-needed-to-increase-india-s-parliament-seats",
-      "summary": "Prime Minister Narendra Modi’s government moved closer to clearing a contentious law to expand the size of India’s parliament after a regional opposition party declared support for the legislation.",
-      "published": "Sat, 28 Nov 2026 10:17:39 GMT",
-      "scraped_at": "2026-11-28T14:45:34.277Z"
-    },
-    {
-      "source_id": "bloomberg",
-      "source_name": "Bloomberg",
-      "category": "글로벌 시장",
-      "title": "Norway’s Wealth Fund Again Votes No to Musk’s Tesla Pay Package",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-28/norway-s-wealth-fund-again-votes-no-to-musk-s-tesla-pay-package",
-      "summary": "Norway’s $2.2 trillion sovereign wealth fund said it is voting against Elon Musk’s 2025 pay package at Tesla Inc.’s annual meeting next week.",
-      "published": "Sat, 28 Nov 2026 10:15:53 GMT",
-      "scraped_at": "2026-11-28T14:45:34.277Z"
-    },
-    {
-      "source_id": "bloomberg",
-      "source_name": "Bloomberg",
-      "category": "글로벌 시장",
-      "title": "Plunging Fuel Prices Bring Relief for Drivers and Central Banks",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-28/plunging-fuel-prices-bring-relief-for-drivers-and-central-banks",
-      "summary": "In a few short weeks, global fuel markets have lurched out of crisis, for now at least.",
-      "published": "Sat, 28 Nov 2026 10:00:00 GMT",
-      "scraped_at": "2026-11-28T14:45:34.277Z"
-    },
-    {
-      "source_id": "bloomberg",
-      "source_name": "Bloomberg",
-      "category": "글로벌 시장",
-      "title": "Eisenkot Edging Closer to Leading Israel With Talks Progressing",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-28/eisenkot-edging-closer-to-leading-israel-with-talks-progressing",
-      "summary": "With just over a week to go, Gadi Eisenkot is within striking distance of a coalition breakthrough that could secure him a parliamentary majority and loosen Benjamin Netanyahu’s three-decade grip on Israeli politics.",
-      "published": "Sat, 28 Nov 2026 09:00:00 GMT",
-      "scraped_at": "2026-11-28T14:45:34.277Z"
-    },
-    {
-      "source_id": "bloomberg",
-      "source_name": "Bloomberg",
-      "category": "글로벌 시장",
-      "title": "RBI Steps Up Gold Loan Scrutiny as Bullion Rout Signals Strain",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-28/rbi-steps-up-gold-loan-scrutiny-as-bullion-rout-signals-strain",
-      "summary": "India’s banking regulator is stepping up scrutiny of the nation’s $247 billion gold-loan sector as a sharp drop in bullion prices erodes the collateral that lenders demand from borrowers, according to people familiar with the matter.",
-      "published": "Sat, 28 Nov 2026 06:39:08 GMT",
-      "scraped_at": "2026-11-28T14:45:34.277Z"
     }
   ]
 }
